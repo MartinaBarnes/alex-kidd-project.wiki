@@ -1,0 +1,1 @@
+Alex Kidd is the the protagonist and the only playable character featured in Alex Kidd: Miracle world
