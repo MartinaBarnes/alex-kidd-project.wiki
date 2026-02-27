@@ -1,4 +1,5 @@
 Alex Kidd is the protagonist and the only playable character featured in Alex Kidd: Miracle world. This characters, as is the one the user uses, has a great amount of diferent mechanics and types of movement to make the game more entertaiment and smooth.
-![alt](https://static.wikia.nocookie.net/alex-kidd/images/e/ea/AlexKiddDX.png/revision/latest?cb=20210415142817#1x100)
+![alt](https://i.postimg.cc/769nJdNs/1-sin-titulo-20260227081703.png)
 
 # Basic Movement
+Our protagonist's basic movement is 
