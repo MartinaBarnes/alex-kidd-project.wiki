@@ -2,7 +2,7 @@ Alex Kidd is the protagonist and the only playable character featured in Alex Ki
 ![alt](https://i.postimg.cc/VvDRbpzf/alex.png)
 # Basic Movement
 ## Earth Movement
-Our protagonist's basic movement is walking from side to side, giving him some acceleration before starting the actual movement. Without counting the inicial acceleration of the movement Alex Kidd can't change the speed of his walk and this speed is only lost when the player stops giving imputs to the character, that is when it stops. When the character stops, it doesn't actually stop 
+Our protagonist's basic movement is walking from side to side, giving him some acceleration before starting the actual movement. Without counting the inicial acceleration of the movement Alex Kidd can't change the speed of his walk and this speed is only lost when the player stops giving imputs to the character, that is when it stops. When the character stops, it doesn't stop (de golpe) it makes a small deaceleration.
 
 ## Water movement
-Our protagonist is able to go into the water and swim in it, the movement in the water is diferent then when walking on land. When swimming, the side to side movement is the same as in land; The character is able to move from left to right and this type of movement comes with a small acceleration before and after the movement
+Our protagonist is able to go into the water and swim in it, the movement in the water is diferent then when walking on land. When swimming, the side to side movement is the same as in land; The character is able to move from left to right and this type of movement comes with a small acceleration before and after the movement. The main diference between earth and water movement is that
