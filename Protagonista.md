@@ -1,9 +1,8 @@
-![alt](https://i.postimg.cc/3x3pmnd4/2-sin-titulo-20260227082039.png)Alex Kidd is the protagonist and the 
-only playable character featured in Alex Kidd: Miracle world. 
-
-This characters, as is the one the user
-uses, has a great amount of diferent mechanics and types 
-of movement to make the game more entertaiment and smooth. 
-
+Alex Kidd is the protagonist and the only playable character featured in Alex Kidd: Miracle world. This characters, as is the one the user, has a great amount of diferent mechanics and types of movement to make the game more entertaiment and smooth. 
+![alt](https://i.postimg.cc/3x3pmnd4/2-sin-titulo-20260227082039.png)
 # Basic Movement
-Our protagonist's basic movement is walking from side to side
+## Earth Movement
+Our protagonist's basic movement is walking from side to side, giving him some acceleration before starting the actual movement. Without counting the inicial acceleration of the movement Alex Kidd can't change the speed of his walk and this speed is only lost when the player stops giving imputs to the character, that is when it stops. 
+
+## Water movement
+Our protagonist is able to go into the water and swim in it, the movement in the water is diferent then when walking on land. When swimming, the side to side movement is the same as in land; The character is able to move from left to right and this type of movement comes with a small acceleration before and after the movement
