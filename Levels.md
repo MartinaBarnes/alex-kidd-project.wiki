@@ -13,7 +13,7 @@ En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un c
 - Anillo de fuego
 
 # Nivel 2: Montaña eterna (2)
-Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: 
+Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: Moto Sukopako por 200 Baums, anillo de fuego por 100 Baums y Teleport powder por 100 Baums.
 
 # Nivel 3: Lago profundo
 
