@@ -1,10 +1,10 @@
 # Nivel 1: Montaña eterna
 En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un cuadro amarillo especial con un signo de interrogación violeta que contiene un objeto que es un anillo que dispara rayos, el cual si no lo recoges, desaparece en poco tiempo. Igualmente, mas abajo podrás encontrar otra caja con un signo de interrogación la cual puedes contener un fantasma o un anillo de fuego. Mientras sigues bajando te encontrarás una caja en el suelo de color violeta con el símbolo de una calavera de color amarillo, siempre que lo pises aparecerá un fantasma. Al final del nivel, llegarás a un punto en el que tendrás que saltar desde una plataforma donde caerás al agua. Éste será el final del nivel, donde tendrás que recorrer el mar y al final te encontrarás con tres cajas y el Onigiri para poder completar el nivel.
 
-Enemigos que podemos encontrar: 
+## Enemigos que podemos encontrar: 
 - 
 
-Objetos que podemos encontrar:
+## Objetos que podemos encontrar:
 - Anillo de fuego
 
 # Nivel 2: Montaña eterna (2)
