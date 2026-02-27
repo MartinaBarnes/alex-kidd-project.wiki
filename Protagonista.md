@@ -6,4 +6,4 @@ of movement to make the game more entertaiment and smooth.
 ![alt](https://i.postimg.cc/3x3pmnd4/2-sin-titulo-20260227082039.png)
 
 # Basic Movement
-Our protagonist's basic movement is 
+Our protagonist's basic movement is walking from side to side
