@@ -1,5 +1,5 @@
 Alex Kidd is the protagonist and the only playable character featured in Alex Kidd: Miracle world. This characters, as is the one the user, has a great amount of diferent mechanics and types of movement to make the game more entertaiment and smooth. 
-![alt](https://i.postimg.cc/hGk3SkGq/Alex-Kidd.webp)
+![alt](https://i.postimg.cc/hGk3SkGq/Alex-Kidd.webp)![alt](https://i.postimg.cc/VvDRbpzf/alex.png)
 # Basic Movement
 ## Earth Movement
 Our protagonist's basic movement is walking from side to side, giving him some acceleration before starting the actual movement. Without counting the inicial acceleration of the movement Alex Kidd can't change the speed of his walk and this speed is only lost when the player stops giving imputs to the character, that is when it stops. 
