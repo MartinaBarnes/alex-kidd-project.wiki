@@ -13,7 +13,7 @@ En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un c
 - Anillo de fuego
 
 # Nivel 2: Montaña eterna (2)
-Comenzamos en la tienda 
+Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: 
 
 # Nivel 3: Lago profundo
 
