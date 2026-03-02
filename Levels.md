@@ -20,7 +20,10 @@ Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos
 - Kaerun
 
 ## Objetos que podemos encontrar:
-
+- Baums
+- Moto Sukopako
+- Anillo de fuego
+- Teleport powder
 
 # Nivel 3: Lago profundo
 Comenzaremos en el agua, a la izquierda podremos ver un objeto que es un Alex Kidd mas pequeño el cual nos dará una vida extra. Seguimos avanzando y nos encontraremos con un 
