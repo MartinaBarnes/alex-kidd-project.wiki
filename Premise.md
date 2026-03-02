@@ -1,0 +1,1 @@
+plot here https://alex-kidd.fandom.com/wiki/Alex_Kidd_in_Miracle_World#Story
