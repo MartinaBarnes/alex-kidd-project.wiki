@@ -26,7 +26,14 @@ Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos
 - Teleport powder
 
 # Nivel 3: Lago profundo
-Comenzaremos en el agua, a la izquierda podremos ver un objeto que es un Alex Kidd mas pequeño el cual nos dará una vida extra. Seguimos avanzando y nos encontraremos con un 
+Comenzaremos en el agua, a la izquierda podremos ver una caja amarilla con interrogante violeta un objeto que es un Alex Kidd mas pequeño el cual nos dará una vida extra. Seguimos avanzando y nos encontraremos con un enemigo el cual es un pulpo. Debes derrotarlo, destrozando las bolas rojas poco a poco hasta llegar a matarlo. En el caso de que lo matemos podremos meternos por el bol donde estaba y tan solo debemos continuar hacia la derecha esquivando o matando a los enemigos. Al llegar al final de la zona del agua llegaremos a una zona de tierra con muchos Baums, entonces continuaremos y tendremos que vencer a diferentes enemigos hasta llegar al Onigiri y la vida extra, pero no podemos destrozar las bolas rojas.
+
+## Enemigos que podemos encontrar: 
+
+
+## Objetos que podemos encontrar:
+
+
 
 # Nivel 4: Hombre de la isla Nurari
 
