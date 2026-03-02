@@ -3,7 +3,8 @@ The _start sequence_ is a looping sequence that occurs upon starting up the game
 The sequence consists of showing the title screen animation, then a gameplay demo and back to the title screen.
 
 # Title screen
-![Screenshot](https://postimg.cc/1g31zfwJ)
+![Screenshot](https://i.postimg.cc/0NpkcSQR/alex-kidd-start.png)
+
 The _Title screen_ has an animated sequence before showing a gameplay demo. The sequence goes as follows:
 1. Blank screen.
 2. The game's title appears.
