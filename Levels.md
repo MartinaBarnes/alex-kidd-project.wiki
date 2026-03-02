@@ -13,9 +13,17 @@ En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un c
 - Anillo de fuego
 
 # Nivel 2: Montaña eterna (2)
-Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: Moto Sukopako por 200 Baums, anillo de fuego por 100 Baums y Teleport powder por 100 Baums.
+Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: Moto Sukopako por 200 Baums, anillo de fuego por 100 Baums y Teleport powder por 100 Baums. En esta fase, es conveniente comprar la Moto Sukopako para avanzar rapidamente pero si chocamos con alguna bola roja, perderemos la moto. Al final de todo, nos encontraremos con el jefe final de esta fase, el cual es un secuaz llamado "Stone Head"the third henchman of the king con el cual jugarás piedra, papel o tijera y cuando lo ganes podrás comerte el Onigiri.
+
+## Enemigos que podemos encontrar: 
+- Sasori
+- Kaerun
+
+## Objetos que podemos encontrar:
+
 
 # Nivel 3: Lago profundo
+Comenzaremos en el agua, a la izquierda podremos ver un objeto que es un Alex Kidd mas pequeño el cual nos dará una vida extra. Seguimos avanzando y nos encontraremos con un 
 
 # Nivel 4: Hombre de la isla Nurari
 
