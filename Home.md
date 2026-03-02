@@ -1,1 +1,3 @@
-Welcome to the alex-kidd-project wiki!
+Alex kidd: in Miracle World is the most known game of the Alex Kidd series. It was first developed by the company Sega for their console Master System and published in Japan on Novemeber 1st 1986 and during the following 3 years it was slowly piblished for the rest of the world finishing in Brazil in 1989.
+
+This game was originally going to be a game adaptation for the famous anime series Dragon Ball but during the development Sega lost the license of the franchase so it ended up becoming an original title. At first, it was planned to be a RPG type game were the protagonist would use Ruyi Jingu Bang (Magical Staff used by an immortal monkey in the chinese clasical novel Journey to the west) but then to be a direct competitor to Nintendo's Super Mario Bros the trajectory of the game changed and it became a platformer.
