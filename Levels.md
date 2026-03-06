@@ -1,5 +1,11 @@
 # Nivel 1: Montaña eterna
-En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un cuadro amarillo especial con un signo de interrogación violeta que contiene un objeto que es un anillo que dispara rayos, el cual si no lo recoges, desaparece en poco tiempo. Igualmente, mas abajo podrás encontrar otra caja con un signo de interrogación la cual puedes contener un fantasma o un anillo de fuego. Mientras sigues bajando te encontrarás una caja en el suelo de color violeta con el símbolo de una calavera de color amarillo, siempre que lo pises aparecerá un fantasma. Al final del nivel, llegarás a un punto en el que tendrás que saltar desde una plataforma donde caerás al agua. Éste será el final del nivel, donde tendrás que recorrer el mar y al final te encontrarás con tres cajas y el Onigiri para poder completar el nivel.
+En este nivel comenzamos en la Montaña Eterna. Al inicio del recorrido encontraremos una caja amarilla especial con un signo de interrogación violeta. Esta caja contiene un objeto que permite disparar rayos (el anillo de fuego). Si no lo recogemos rápidamente, desaparecerá al poco tiempo.
+
+Más adelante, al descender por la montaña, encontraremos otra caja con signo de interrogación que puede contener distintos objetos o incluso un enemigo, como un fantasma. También veremos una caja violeta situada en el suelo con el símbolo de una calavera amarilla; al pisarla aparecerá un fantasma que intentará atacarnos.
+
+Continuando el recorrido, tendremos que avanzar entre plataformas mientras evitamos enemigos y obstáculos. Casi al final del nivel llegaremos a una zona desde la que deberemos saltar desde una plataforma para caer al agua.
+
+En la última parte del nivel tendremos que nadar atravesando el mar mientras evitamos a los enemigos acuáticos. Finalmente, encontraremos tres cajas y el Onigiri, que nos permitirá completar el nivel y continuar con la aventura.
 
 ## Enemigos que podemos encontrar: 
 - Kaicho
@@ -13,11 +19,18 @@ En este nivel comenzamos en la Montaña eterna. Justo al principio, veremos un c
 - Anillo de fuego
 
 # Nivel 2: Montaña eterna (2)
-Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos la tienda donde podemos encontrar estos objetos: Moto Sukopako, anillo de fuego y Teleport powder. En esta fase, es conveniente comprar la Moto Sukopako para avanzar rapidamente pero si chocamos con alguna bola roja, perderemos la moto. Al final de todo, nos encontraremos con el jefe final de esta fase, el cual es un secuaz llamado "Stone Head"the third henchman of the king con el cual jugarás piedra, papel o tijera y cuando lo ganes podrás comerte el Onigiri.
+Continuamos en la Montaña Eterna, esta vez en la segunda fase del área. Al comienzo del nivel encontraremos una tienda en la que podremos comprar varios objetos: la Moto Sukopako, el anillo de fuego y el Teleport Powder.
+
+En esta fase es recomendable comprar la Moto Sukopako, ya que permite avanzar más rápidamente por el escenario. Sin embargo, si chocamos contra una bola roja o contra un enemigo perderemos la moto y tendremos que continuar el nivel a pie.
+
+A lo largo del recorrido encontraremos diferentes enemigos y cajas que contienen Baums, los cuales podremos recoger para comprar objetos en futuras tiendas.
+
+Al final del nivel nos enfrentaremos al jefe de esta fase, un secuaz del rey llamado Gooseka the Slippery. Para derrotarlo tendremos que jugar una partida de piedra, papel o tijera. Si logramos ganarle, podremos recoger el Onigiri, que marca el final del nivel.
 
 ## Enemigos que podemos encontrar: 
 - Sasori
 - Kaerun
+- Gooseka the Slippery (Boss)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -26,21 +39,47 @@ Continuamos en la montaña eterna, pero esta vez en la fase 2, en frente tenemos
 - Teleport powder
 
 # Nivel 3: Lago profundo
-Comenzaremos en el agua, a la izquierda podremos ver una caja amarilla con interrogante violeta un objeto que es un Alex Kidd mas pequeño el cual nos dará una vida extra. Seguimos avanzando y nos encontraremos con un enemigo el cual es un pulpo. Debes derrotarlo, destrozando las bolas rojas poco a poco hasta llegar a matarlo. En el caso de que lo matemos podremos meternos por el bol donde estaba y tan solo debemos continuar hacia la derecha esquivando o matando a los enemigos. Al llegar al final de la zona del agua llegaremos a una zona de tierra con muchos Baums, entonces continuaremos y tendremos que vencer a diferentes enemigos hasta llegar al Onigiri y la vida extra, pero no podemos destrozar las bolas rojas.
+El nivel comienza en una zona acuática. A la izquierda encontraremos una caja amarilla con un signo de interrogación violeta que contiene una vida extra, representada por un Alex Kidd pequeño.
+
+Al avanzar por el agua aparecerá un enemigo con forma de pulpo. Para derrotarlo tendremos que destruir poco a poco las bolas rojas que lo rodean. Una vez eliminado, podremos entrar por el hueco donde se encontraba y continuar el camino.
+
+Después deberemos avanzar hacia la derecha, esquivando o derrotando a los enemigos que aparezcan durante el recorrido. Al final de la zona acuática llegaremos a una parte de tierra firme donde encontraremos numerosos Baums.
+
+En esta última parte del nivel tendremos que enfrentarnos a varios enemigos antes de llegar al final. Allí encontraremos el Onigiri y otra vida extra. Sin embargo, las bolas rojas no pueden ser destruidas, por lo que tendremos que evitarlas.
 
 ## Enemigos que podemos encontrar: 
-- Pulpo
-- 
+- Tentacles
+- Petit fish
+- Killer fish
+- Kaicho
+- Sasori
 
 ## Objetos que podemos encontrar:
 - Baums
 - Vida extra
-- 
-
 
 # Nivel 4: Hombre de la isla Nurari
+En este nivel comenzaremos saltando sobre varias burbujas azules y rojas que funcionan como plataformas. Tras superar esta zona, llegaremos a un pequeño tramo donde encontraremos lava; si caemos en ella moriremos inmediatamente.
+
+Continuando el recorrido, tendremos que seguir saltando entre plataformas hasta llegar a otro tramo con lava. Después de superarlo, aparecerán diferentes enemigos que tendremos que esquivar o derrotar para poder continuar.
+
+Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el Peticopter. Tras hablar con él y recoger el Peticopter, podremos recoger el Onigiri que marca el final del nivel.
+
+## Enemigos que podemos encontrar: 
+- Kaicho
+- Sasori
+
+## Objetos que podemos encontrar:
+- Baums
+- Peticopter
 
 # Nivel 5: Hombre de la isla Nurari (2)
+
+## Enemigos que podemos encontrar: 
+
+## Objetos que podemos encontrar:
+
+
 
 # Nivel 6: La ciudad de Namui
 
