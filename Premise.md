@@ -1,7 +1,5 @@
-Many centuries ago, on the planet [Aries](https://alex-kidd.fandom.com/wiki/Aries), there lived a boy named [Alex Kidd](https://alex-kidd.fandom.com/wiki/Alex_Kidd). For seven years he lived on Mt. Eternal studying [Shellcore](https://alex-kidd.fandom.com/wiki/Shellcore), an ancient art that makes one strong enough to break [rocks](https://alex-kidd.fandom.com/wiki/Block) into pieces.
+Really far away, on the planet Aries (also known as Miracle World) there was a student of the ancient move of Shellcore, a special type of art that made the user strong enought to be able to break rocks easily with just his hands, this student name was Alex Kidd.
 
-One day, as he was leaving the mountain for his spiritual homeland, he encountered a [dying man](https://alex-kidd.fandom.com/wiki/Dying_man) who told him that the peaceful city of [Radaxian](https://alex-kidd.fandom.com/wiki/Radaxian) was in grave danger. Before taking his last breath, the man gave Alex a piece of a map and a medallion made of Sun Stone.
+One day, Alex kidd finds a dying man who explains to him that the city of Radaxian was being attacked even if the city was know for it's calm and pacific nature. Just before dying, the man gave Alex Kidd a map and a medallion. 
 
-What does it all mean? The only way to find out is to journey through the Miracle World looking for the answers.
-
-
+With all this Alex Kidd takes what it was given to him and crosses the whole planet to save Radaxian.
