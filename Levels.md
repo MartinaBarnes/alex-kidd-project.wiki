@@ -74,15 +74,34 @@ Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el P
 - Peticopter
 
 # Nivel 5: Hombre de la isla Nurari (2)
+En este nivel comenzaremos utilizando el Peticopter. Durante el recorrido deberemos evitar caer al agua o chocar contra los enemigos y las bolas rojas, ya que esto provocará que perdamos el vehículo y muramos.
+
+Mientras avanzamos podremos colocarnos sobre  las bolas rojas y disparar a los enemigos o simplemente esquivarlos. Será importante controlar bien la altura del Peticopter para evitar los obstáculos que aparecen a lo largo del camino.
+
+Tras avanzar durante un tiempo por el nivel, finalmente llegaremos al Onigiri.
+
+## Enemigos que podemos encontrar: 
+- Kaicho
+- Fly fish
+
+## Objetos que podemos encontrar:
+- Baums
+
+# Nivel 6: La ciudad de Namui
+Al comenzar el nivel encontraremos una tienda justo enfrente. Es recomendable comprar el Peticopter, ya que nos permitirá avanzar más rápidamente por el escenario y recoger una mayor cantidad de Baums.
+
+El escenario presenta el paisaje de una ciudad o un pequeño pueblo, con varios edificios a lo largo del recorrido. También encontraremos cajas con el símbolo de una calavera, las cuales es mejor evitar.
+
+Más adelante veremos una bola de fuego girando alrededor de una caja amarilla con un signo de interrogación violeta. Esta caja contiene una vida extra.
+
+Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger muchos de los Baums que aparecen en el nivel. Al final del recorrido tendremos que abandonar el Peticopter y enfrentarnos a un toro, al que deberemos derrotar golpeándolo varias veces.
 
 ## Enemigos que podemos encontrar: 
 
 ## Objetos que podemos encontrar:
 
 
-
-# Nivel 6: La ciudad de Namui
-
+Tras vencerlo, hablaremos con Saint Nurari, quien nos entregará el Onigiri que marca el final del nivel.
 # Nivel 7: Montaña Kave
 
 # Nivel 8: La Selva Negra
