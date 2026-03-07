@@ -1,3 +1,7 @@
+There is a total of 17 levels with varying lengths and levels of difficulty. They all start at an arbitrary starting point and end by collecting a rice ball (_onigiri_).
+
+![Rice ball image](https://i.postimg.cc/13PsWqYL/onigiri.png)
+
 # Nivel 1: Montaña eterna
 En este nivel comenzamos en la Montaña Eterna. Al inicio del recorrido encontraremos una caja amarilla especial con un signo de interrogación violeta. Esta caja contiene un objeto que permite disparar rayos (el anillo de fuego). Si no lo recogemos rápidamente, desaparecerá al poco tiempo.
 
