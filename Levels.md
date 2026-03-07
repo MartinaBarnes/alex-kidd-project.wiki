@@ -23,25 +23,24 @@ On this last part, we'll have to swim underwater while avoiding new aquatic enem
 - Power Bracelet
 - Baum bags
 
-# Nivel 2: Montaña eterna (2)
-Continuamos en la Montaña Eterna, esta vez en la segunda fase del área. Al comienzo del nivel encontraremos una tienda en la que podremos comprar varios objetos: la Moto Sukopako, el anillo de fuego y el Teleport Powder.
+# Level 2: Mt. Eternal (2)
 
-En esta fase es recomendable comprar la Moto Sukopako, ya que permite avanzar más rápidamente por el escenario. Sin embargo, si chocamos contra una bola roja o contra un enemigo perderemos la moto y tendremos que continuar el nivel a pie.
+A follow-up to the previous level, still on Mt. Eternal. At the beginning there's an item shop where we'll be able to purchase either a Sukopako Motorcycle, a Power Bracelet and a Teleport Powder. It's recommended to get the Sukopako Motorcycle as this stage is designed around it.
 
-A lo largo del recorrido encontraremos diferentes enemigos y cajas que contienen Baums, los cuales podremos recoger para comprar objetos en futuras tiendas.
+The level contains sets of breakable block mountains (with sludge pools beneath it) with [Monster Frogs](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog) and baum bags on them, separated with flat portions with [Scorpions](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion) and red orbs that will destroy the bike upon impact.
 
-Al final del nivel nos enfrentaremos al jefe de esta fase, un secuaz del rey llamado Gooseka the Slippery. Para derrotarlo tendremos que jugar una partida de piedra, papel o tijera. Si logramos ganarle, podremos recoger el Onigiri, que marca el final del nivel.
+At the end of the level, we'll lose our bike before facing Gooseka the Slippery on a rock, paper, scissors match. Upon winning, he'll die and leave a rice ball behind, marking the end of the level.
 
-## Enemigos que podemos encontrar: 
-- Sasori
-- Kaerun
+## Enemies encountered
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
+- [Monster Frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - Gooseka the Slippery (Boss)
 
-## Objetos que podemos encontrar:
-- Baums
-- Moto Sukopako
-- Anillo de fuego
-- Teleport powder
+## Items found
+- Baum bags
+- Sukopako Motorcycle
+- Power Bracelet
+- Teleport Powder
 
 # Nivel 3: Lago profundo
 El nivel comienza en una zona acuática. A la izquierda encontraremos una caja amarilla con un signo de interrogación violeta que contiene una vida extra, representada por un Alex Kidd pequeño.
