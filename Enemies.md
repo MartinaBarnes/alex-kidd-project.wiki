@@ -32,4 +32,4 @@ Originally known as _Kaerun_, the Monster Frog is a green frog that appears duri
 
 ![Image of a Scorpion](https://i.postimg.cc/dtWDTn07/sasori.png)
 
-Originally known as _Sasori_, the Scorpion is a small red scorpion that appears during motorcycle sections which move from side to side, changing directions when hitting a wall. Unlike other enemies, these can't be run over with the motorcycle and will destroy it instead.
+Originally known as _Sasori_, the Scorpion is a small red scorpion that appears during motorcycle sections which move from side to side, changing directions when hitting a wall.
