@@ -38,4 +38,4 @@ Originally known as _Sasori_, the Scorpion is a small red scorpion that appears 
 
 ![Image of an Octopus](https://i.postimg.cc/8zj31k3y/tentacles.png)
 
-Originally known as _Tentacles_, the Octopus is a big red octopi inside a pot. It's stationary and will flail a segmented tentacle in a predetermined way. In order to defeat them, the player will have to first destroy every segment of the tentacle before being able to hit the body, but it's very dangerous -- so it's advised to just dodge the tentacle and go around it.
+Originally known as _Tentacles_, the Octopus is a big red octopi inside a pot. It's stationary and will flail a segmented tentacle in a predetermined way. In order to defeat them, the player will have to first destroy every segment of the tentacle before being able to hit the body -- but it's very dangerous, so it's advised to just dodge the tentacle and go around it.
