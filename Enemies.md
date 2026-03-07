@@ -51,3 +51,23 @@ Originally known as _Tentacles_, the Octopus is a big red octopi inside a pot. I
 ![Image of a Sea Horse](https://i.postimg.cc/tChdWKxf/tatuzo.png)
 
 Originally known as _Tatuzo_, the Sea Horse is a small purple sea horse which swims in a pattern indefinitely. First, it swims down a distance, then to the left in a wave fashion, then down again. Once the pattern is completed, it'll do the same backwards and repeat.
+
+# Rolling Rock
+
+TODO:
+
+# Bat
+
+TODO:
+
+# Monkey
+
+TODO:
+
+# Fly Fish
+
+TODO:
+
+# Flame
+
+TODO:
