@@ -2,7 +2,7 @@
 
 ![Image of a Ghost](https://i.postimg.cc/J4VrSg2L/ghost.png)
 
-The Ghost appears as a stereotypical blanket ghost but with a cane. It appears on _question mark boxes_ and _purple skull boxes_. Upon spawning, it will wait for a couple seconds before becoming active, and then start to fly towards the player, killing them on touch. In order to avoid it, the player must flee the Ghost until it disappears from the screen.
+The Ghost appears as a stereotypical blanket ghost but with a cane and two yellow eyes. It appears on _question mark boxes_ and _purple skull boxes_. Upon spawning, it will wait for a couple seconds before becoming active, and then start to fly towards the player, killing them on touch. In order to avoid it, the player must flee the Ghost until it disappears from the screen.
 
 # Monster Bird
 
