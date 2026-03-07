@@ -25,6 +25,7 @@ The Killer Fish is a green fish with an angry face which swims fast from side to
 # Monster Frog
 
 ![Image of a Monster Frog](https://i.postimg.cc/7ZDXfHfy/kaerun.png)
+
 Originally known as _Kaerun_, the Monster Frog is a green frog that appears during motorcycle sections which jumps upwards when the player approaches them.
 
 # Scorpion
