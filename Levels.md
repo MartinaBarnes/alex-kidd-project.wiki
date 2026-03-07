@@ -2,25 +2,26 @@ There is a total of 17 levels with varying lengths and levels of difficulty. The
 
 ![Rice ball image](https://i.postimg.cc/13PsWqYL/onigiri.png)
 
-# Nivel 1: Montaña eterna
-En este nivel comenzamos en la Montaña Eterna. Al inicio del recorrido encontraremos una caja amarilla especial con un signo de interrogación violeta. Esta caja contiene un objeto que permite disparar rayos (el anillo de fuego). Si no lo recogemos rápidamente, desaparecerá al poco tiempo.
+# Level 1: Mt. Eternal
 
-Más adelante, al descender por la montaña, encontraremos otra caja con signo de interrogación que puede contener distintos objetos o incluso un enemigo, como un fantasma. También veremos una caja violeta situada en el suelo con el símbolo de una calavera amarilla; al pisarla aparecerá un fantasma que intentará atacarnos.
+The first level of the game is Mt. Eternal, beginning at the top of it. At the starting point we can find a [yellow question mark box](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Boxes#yellow-with-question-mark) containing a _Power Bracelet_.
 
-Continuando el recorrido, tendremos que avanzar entre plataformas mientras evitamos enemigos y obstáculos. Casi al final del nivel llegaremos a una zona desde la que deberemos saltar desde una plataforma para caer al agua.
+Next, while descending the mountain, we'll find another yellow question mark box containing a [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost), and later, a [purple skull box](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Boxes#purple-with-skull) which will spawn [Ghosts](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost).
 
-En la última parte del nivel tendremos que nadar atravesando el mar mientras evitamos a los enemigos acuáticos. Finalmente, encontraremos tres cajas y el Onigiri, que nos permitirá completar el nivel y continuar con la aventura.
+At the end of the descent, after avoiding enemies and obstacles, we'll be able to jump down to a body of water, reaching the last stretch of the level.
 
-## Enemigos que podemos encontrar: 
-- Kaicho
-- Ghost
-- Petit fish
-- Fishman
-- Killer fish
+On this last part, we'll have to swim underwater while avoiding new aquatic enemies. At the end we'll find three boxes and a rice ball, allowing us to finish the level.
 
-## Objetos que podemos encontrar:
-- Baums
-- Anillo de fuego
+## Enemies encountered
+- [Monster Bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
+- [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
+- [Poisonous Fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
+- [Merman](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#merman)
+- [Killer Fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
+
+## Items found
+- Power Bracelet
+- Baum bags
 
 # Nivel 2: Montaña eterna (2)
 Continuamos en la Montaña Eterna, esta vez en la segunda fase del área. Al comienzo del nivel encontraremos una tienda en la que podremos comprar varios objetos: la Moto Sukopako, el anillo de fuego y el Teleport Powder.
