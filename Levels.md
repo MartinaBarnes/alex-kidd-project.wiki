@@ -98,15 +98,23 @@ El escenario presenta el paisaje de una ciudad o un pequeño pueblo, con varios 
 
 Más adelante veremos una bola de fuego girando alrededor de una caja amarilla con un signo de interrogación violeta. Esta caja contiene una vida extra.
 
-Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger muchos de los Baums que aparecen en el nivel. Al final del recorrido tendremos que abandonar el Peticopter y enfrentarnos a un toro, al que deberemos derrotar golpeándolo varias veces.
+Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger muchos de los Baums que aparecen en el nivel. Al final del recorrido tendremos que abandonar el Peticopter y enfrentarnos a un toro, al que deberemos derrotar golpeándolo varias veces. Tras vencerlo, hablaremos con Saint Nurari, quien nos entregará el Onigiri que marca el final del nivel.
 
 ## Enemigos que podemos encontrar: 
+- Daruman
+- Sasori
+- Flame
+- Ox
 
 ## Objetos que podemos encontrar:
+- Baums
 
-
-Tras vencerlo, hablaremos con Saint Nurari, quien nos entregará el Onigiri que marca el final del nivel.
 # Nivel 7: Montaña Kave
+Eampezamos dentro de la montaña en la cual tendremos que avanzar y encontrarnos con varios enemigos y tramos de lava rompiendo bloques en algunas ocasiones. Encontraremos una caja amarilla con un interrogante violeta la cual contendrá un anillo de fuego el cual es conveniente coger. Como siempre, evitaremos las cajas con una calavera. Llegaremos a un lugar donde tendremos que bajar con cuidado sin caer al charco de lava y podremos obtener la bola azul con una estrella roja la cual nos dará muchos Baums. 
+
+
+
+
 
 # Nivel 8: La Selva Negra
 
