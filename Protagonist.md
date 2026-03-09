@@ -2,7 +2,7 @@ Alex Kidd is the protagonist and the only playable character featured in Alex Ki
 
 ![alt](https://i.postimg.cc/VvDRbpzf/alex.png)
 
-# Basic Movement
+# Basic movement
 
 ## Ground movement
 
