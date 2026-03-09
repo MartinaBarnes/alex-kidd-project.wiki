@@ -54,7 +54,9 @@ Originally known as _Tatuzo_, the Sea Horse is a small purple sea horse which sw
 
 # Rolling Rock
 
-TODO:
+![Image of a Rolling Rock](https://i.postimg.cc/GHBwNDVw/Captura-de-pantalla-2026-03-09-083138.png)
+
+The Rolling Rock is a rock with eyes and arms which moves on the ground endlessly, falling from platforms, changing directions when hitting a wall.
 
 # Bat
 
@@ -64,11 +66,15 @@ Originally known as _Derobat_, the Bat is a small brown bat which moves from sid
 
 # Monkey
 
-TODO:
+![Image of a Monkey](https://i.postimg.cc/2VqRJWMN/Captura-de-pantalla-2026-03-09-083217.png)
+
+Originally known as _Tekkochan_, the Monkey is a monkey with a red vest, appearing on top of trees. It's stationary and constantly throws green fruits at the player.
 
 # Fly Fish
 
-TODO:
+![Image of a Fly Fish](https://i.postimg.cc/gwh3Bgq5/Captura-de-pantalla-2026-03-09-083233.png)
+
+The Fly Fish appears as a green fish in the water. It will attempt to jump to hit the player. If the player goes past them before they jump out of the water they'll cancel the jump and go back down.
 
 # Flame
 
@@ -80,8 +86,9 @@ There are three variants:
 
 - Stationary.
 - Moving in circles.
-- Moving from side to side, changing directions after hitting a wall or an edge.
+- Moving from side to side, changing directions after hitting a wall or the edge of a platform.
 
 # Hopper
+![Image of a Hopper](https://i.postimg.cc/Yh4KVFVT/Captura-de-pantalla-2026-03-09-083102.png)
 
-TODO:
+Originally known as _Daruman_, the Hopper is a daruma doll which moves by jumping forward, changing directions when hitting a wall.
