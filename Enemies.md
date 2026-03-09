@@ -94,3 +94,9 @@ There are three variants:
 ![Image of a Hopper](https://i.postimg.cc/Yh4KVFVT/Captura-de-pantalla-2026-03-09-083102.png)
 
 Originally known as _Daruman_, the Hopper is a daruma doll which moves by jumping forward, changing directions when hitting a wall.
+
+#Boses
+Final level enemies in Alex Kidd, the boss fight is a match of rock, paper scisor. When beating them, they'll transform into the onigiri to finish the level but when lossing the match they turn you into stone.
+
+##Gooseka the Slippery
+Appears at Lake Fathom and before the Radaxian Castle. The first encounter with him it's a regular rock, paper, scisors match were if you win 2 rounds the enemy will be defeted but on his second encounter if you beat 2 of 3 rounds he will throw his head at Alex and to actually beat him the player will need to punch the flying head. !()[https://i.postimg.cc/x104dBfc/Gooseka-rps.webp]
