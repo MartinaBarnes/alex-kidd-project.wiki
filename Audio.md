@@ -14,3 +14,16 @@
 | Game Over | [Play](https://nu.vgmtreasurechest.com/soundtracks/alex-kidd-in-miracle-world-master-system/pvjjqdvs/10%20-%20Game%20Over.mp3) | A short tune played during the game over screen. |
 
 # Sound effects
+| Effect | Audio |
+| ------ | ----- |
+| Jump | [Sample](https://www.101soundboards.com/sounds/3000051-01) |
+| Punch | [Sample](https://www.101soundboards.com/sounds/3000067-03) |
+| Block breaking | [Sample](https://www.101soundboards.com/sounds/3000041-04) |
+| Box breaking | [Sample](https://www.101soundboards.com/sounds/3000075-05) |
+| Item pickup (or use) | [Sample](https://www.101soundboards.com/sounds/3000080-06) |
+| Enemy defeated | [Sample](https://www.101soundboards.com/sounds/3000038-07) |
+| Coin pickup | [Sample](https://www.101soundboards.com/sounds/3000072-08) |
+| Power Bracelet firing | [Sample](https://www.101soundboards.com/sounds/3000028-10) |
+| Dialogue box deploying | [Sample](https://www.101soundboards.com/sounds/3000036-13) |
+| Rock, paper, scissors! | [Sample](https://www.101soundboards.com/sounds/3000055-14) |
+| Octopus defeated | [Sample](https://www.101soundboards.com/sounds/3000061-15) |
