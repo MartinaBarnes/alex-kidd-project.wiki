@@ -25,6 +25,9 @@ Wife of Igul and princess of Radaxia, she was imprisioned by Janken and saved by
 
 ![alt](https://i.postimg.cc/jqXQZ2Qr/Nora.webp)
 
+# Village Elder
+https://alex-kidd.fandom.com/wiki/Village_Elder
+
 # High Stone
 King of Nibana, gives Alex Kidd the Hirotta Stone after reciving the personal letter to the nibana kingdom.
 
@@ -46,6 +49,6 @@ He appears at Bingoo lowland at the the kingdom of Nibana and he is a Janken bos
 ![alt](https://i.postimg.cc/mD1GLKLg/Parplin-rps.webp)
 
 # Jaken the Great
-He is the final Janken boss. Invaded Radaxian, spread monster and turned people into monsters.
+He is the final Janken boss. Invaded Radaxian, spread monsters and turned people into rock statues. he allegedly kidnapped the king and the queen
 
 ![alt](https://i.postimg.cc/Jzsx28P8/Janken-rps.webp)
