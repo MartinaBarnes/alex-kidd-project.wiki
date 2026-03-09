@@ -110,29 +110,28 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 - Baums
 
 # Nivel 7: Montaña Kave
-El nivel comienza en el interior de una montaña, donde Alex deberá avanzar a través de varios enemigos y múltiples tramos de lava. Durante el recorrido será necesario destruir distintos bloques para poder continuar.
+El nivel se desarrolla en el interior de una montaña con numerosos enemigos, bloques destructibles y tramos de lava. Durante el recorrido se pueden obtener objetos como el anillo de fuego y la Telepathy Ball, además de una vida extra al activar un bloque especial que abre un camino oculto.
 
-En una de las primeras secciones se encuentra una caja amarilla con interrogante violeta que contiene un anillo de fuego, objeto recomendable para facilitar el combate contra enemigos. Como en otros niveles, conviene evitar las cajas marcadas con una calavera.
-
-Más adelante aparece una zona en la que es necesario descender con cuidado para no caer en un charco de lava. En esta área se puede obtener una bola azul con una estrella roja, conocida como Telepathy Ball.
-
-Tras salir de este hueco, para continuar avanzando y recoger la mayor cantidad posible de Baums, es necesario destruir una caja amarilla con una calavera negra. Aunque estas cajas suelen evitarse durante el juego, en este caso es necesario y no representan un gran peligro.
-
-A lo largo del nivel continúan apareciendo secciones con lava y numerosos bloques destructibles. En una de estas zonas puede encontrarse otra caja amarilla con interrogante violeta que, al romperse, liberará un fantasma.
-
-Posteriormente aparece un bloque morado en el suelo con una estrella amarilla. Al pisarlo, la pared situada enfrente desaparece, permitiendo acceder a una vida extra contenida en un bloque amarillo con interrogante violeta situado en la parte superior. En esta área también aparecen bloques morados con calaveras amarillas y otra caja amarilla con calavera negra, los cuales deben evitarse.
-
-Otro bloque amarillo con interrogante violeta proporciona nuevamente un anillo de fuego. Tras superar el último tramo de lava, el nivel concluye con un enfrentamiento contra Chokkina the Clever, quien desafía a Alex a una partida de piedra, papel o tijera. Al ganar el desafío, Alex obtiene el onigiri, necesario para continuar la aventura.
+También aparecen cajas peligrosas con calaveras y un bloque que libera un fantasma, por lo que es necesario avanzar con precaución. Tras superar el último tramo de lava, el nivel finaliza con un desafío de piedra, papel o tijera contra Chokkina the Clever, y al ganar se obtiene el onigiri.
 
 ## Enemigos que podemos encontrar: 
-- 
+- Rolling Rock
+- Derobat
+- Sasori
+- Flame
+- Ghost
+- Chokkina the Clever (Boss)
 
 ## Objetos que podemos encontrar:
-
-
-
+- Baums
+- Power Bracelet
+- Telepathy Ball
+- Vida extra
 
 # Nivel 8: La Selva Negra
+Comenzamos en la selva, justo en frente de una tienda en la cual podremos encontrar estos objetos: Sukopako Motorcycle, Cápsula Mágica y 
+
+
 
 # Nivel 9: La Selva Negra, el lago
 
