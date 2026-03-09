@@ -241,12 +241,18 @@ Al final del nivel encontraremos también un Power Bracelet. Durante el recorrid
 Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico tambien y podremos enfrentar y encontrar diferentes objetos, incluso en algunas zonas tendremos que ir agachados para poder obtener objetos como el Power Bracelet. También encontraremos bloques que al pisarlos desaparecen, y muchos tipos de puzzles y parkours diferentes. Es muy facil no tener cuidado y dejar muchos objetos atrás. Al final tendremos que derrotar a Janken en una sala. Al derrotarlo se petrificará. Podremos entrar a una habitacion sobre esa sala donde encontraremos a la prometida de Alex, la princesa Lora que nos entregará el onigiri.
 
 ## Enemigos que podemos encontrar: 
-
+- Flame
+- Sasori
+- Kaerun
+- Ghost
+- 
 
 ## Objetos que podemos encontrar:
-
-
-
-
+- Baums
+- Power Bracelet
+- Vida extra
 
 # Nivel 17: Lago Cragg
+
+
+
