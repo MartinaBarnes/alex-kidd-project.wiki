@@ -23,7 +23,7 @@ The items that may appear on the shop are as follows:
 
 | Item  | Price | Icon |
 | ------------- | ------------- | ------------- |
-| Power bracelet  | 100 braums  | ![pw](https://static.wikia.nocookie.net/alex-kidd/images/2/29/PowerBracelet.png/revision/latest?cb=20200629034103 width=100) |
+| Power bracelet  | 100 braums  | ![pw](https://static.wikia.nocookie.net/alex-kidd/images/2/29/PowerBracelet.png/revision/latest?cb=20200629034103 = 250x) |
 | Teleport powder  | 100 braums  |  |
 | Magic capsule A | 100 braums |  |
 | Magic capsule B | 120 braums |  |
