@@ -27,3 +27,9 @@
 | Dialogue box deploying | [Sample](https://www.101soundboards.com/sounds/3000036-13) |
 | Rock, paper, scissors! | [Sample](https://www.101soundboards.com/sounds/3000055-14) |
 | Octopus defeated | [Sample](https://www.101soundboards.com/sounds/3000061-15) |
+| Pedicopter firing | [Sample](https://www.101soundboards.com/sounds/3000057-16) |
+| Player falling from destroyed Pedicopter | [Sample](https://www.101soundboards.com/sounds/3000083-18) |
+| Magic capsule A deployed | [Sample](https://www.101soundboards.com/sounds/3000043-22) |
+| Alex clone spawn | [Sample](https://www.101soundboards.com/sounds/3000047-21) |
+| Alex clone jumps | [Sample](https://www.101soundboards.com/sounds/3000034-23) |
+| Player death | [Sample](https://www.101soundboards.com/sounds/3000045-35) |
