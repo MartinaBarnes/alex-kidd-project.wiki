@@ -16,3 +16,10 @@ The Peticopter is a vehicle that, depending on the level, is available as an opt
 
 It's an air vehicle that slowly falls down and you can move upwards or side to side with it. It has a projectile weapon equipped used to kill enemies and break breakable blocks. It can be destroyed by either touching an enemy or the underside of a block.
 
+# Suisui Boat
+
+![Image of the Suisui Boat](https://i.postimg.cc/D8TFW6z2/Captura-de-pantalla-2026-03-09-090857.png)
+
+The Suisui Boat is a vehicle exclusive to the Bingoo Lowland level.
+
+It's a water vehicle similar to the [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Vehicles#sukopako-motorcycle) in which it always moves forward, and you can accelerate, brake (although never to a full stop) and jump with it. It can kill enemies and break breakable blocks it finds in its way, however it's destroyed upon touching the red orb. The only difference is that it floats on the water.
