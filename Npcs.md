@@ -21,7 +21,7 @@ Alex Kidd's twin brother and later the ruler of Radaxian. He gets saved by Alex 
 ![alt](https://i.postimg.cc/hvqyxYBh/Igultransparent.webp)
 
 # Princess Lora
-Wife of Igul and princess of Radaxia, she was imprisioned by Jaken and saved by Alex Kidd.
+Wife of Igul and princess of Radaxia, she was imprisioned by Janken and saved by Alex Kidd.
 
 ![alt](https://i.postimg.cc/jqXQZ2Qr/Nora.webp)
 
@@ -30,22 +30,22 @@ King of Nibana, gives Alex Kidd the Hirotta Stone after reciving the personal le
 
 ![alt](https://i.postimg.cc/mktDYmyg/High-Stone.webp)
 
-## Gooseka the Slippery
-Appears at Lake Fathom and before the Radaxian Castle and he is a Janken boss. The first encounter with him it's a regular rock, paper, scisors match were if you win 2 rounds the enemy will be defeted but on his second encounter if you beat 2 of 3 rounds he will throw his head at Alex and to actually beat him the player will need to punch the flying head. 
+# Gooseka the Slippery
+Appears at Lake Fathom and before the Radaxian Castle and he is a Janken boss. 
 
 ![](https://i.postimg.cc/fWf7byJH/Gooseka-rps.webp)
 
-## Chokkina the Sly
-Appears at Mt.Kave and at City of Radaxian adn it's a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion, while his body is throwing proyectiles.
+# Chokkina the Sly
+Appears at Mt.Kave and at City of Radaxian adn it's a Janken boss.
 
 ![alt](https://i.postimg.cc/zvYFLRrV/Chokkina-rps.webp)
 
-##Parplin the Pursuer
-He appears at Bingoo lowland at the the kingdom of Nibana and he is a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion.
+# Parplin the Pursuer
+He appears at Bingoo lowland at the the kingdom of Nibana and he is a Janken boss.
 
 ![alt](https://i.postimg.cc/mD1GLKLg/Parplin-rps.webp)
 
-## Jaken the Great
-He is the final Janken boss. At first the fight is only a rock, paper, scissor but after beating him in a Janken match he will throw you bubbles while you have to try getting close to him and punch 3 times his face.
+# Jaken the Great
+He is the final Janken boss. Invaded Radaxian, spread monster and turned people into monsters.
 
 ![alt](https://i.postimg.cc/Jzsx28P8/Janken-rps.webp)
