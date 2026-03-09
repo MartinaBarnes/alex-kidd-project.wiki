@@ -114,6 +114,8 @@ El nivel se desarrolla en el interior de una montaña con numerosos enemigos, bl
 
 También aparecen cajas peligrosas con calaveras y un bloque que libera un fantasma, por lo que es necesario avanzar con precaución. Tras superar el último tramo de lava, el nivel finaliza con un desafío de piedra, papel o tijera contra Chokkina the Clever, y al ganar se obtiene el onigiri.
 
+AQUI HAY UN SECRETO
+
 ## Enemigos que podemos encontrar: 
 - Rolling Rock
 - Derobat
@@ -129,15 +131,60 @@ También aparecen cajas peligrosas con calaveras y un bloque que libera un fanta
 - Vida extra
 
 # Nivel 8: La Selva Negra
-Comenzamos en la selva, justo en frente de una tienda en la cual podremos encontrar estos objetos: Sukopako Motorcycle, Cápsula Mágica y 
+El nivel comienza en la selva, frente a una tienda donde pueden comprarse varios objetos, entre ellos la Sukopako Motorcycle, la Cápsula Mágica A y la Psychic Wand. Se recomienda adquirir la motocicleta para avanzar con mayor rapidez y superar las numerosas secciones con saltos y pinchos.
 
+Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos. Tras vencerlo, el enemigo entregará el Onigiri.
 
+## Enemigos que podemos encontrar: 
+- Derobat
+- Ghost
+- Grizzly Bear
+
+## Objetos que podemos encontrar:
+- Baums
 
 # Nivel 9: La Selva Negra, el lago
+El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante el recorrido debe avanzar rápidamente mientras salta entre bolas rojas, evitando chocar con ellas. Alex también puede lanzar bolas de fuego para defenderse. Pronto encontraremos el onigiri.
+
+## Enemigos que podemos encontrar: 
+- Kaicho
+- Fly fish
+
+## Objetos que podemos encontrar:
+- Baums
 
 # Nivel 10: Tierras bajas de Bingoo
+El nivel comienza frente a una tienda donde pueden adquirirse el Peticopter, la Cápsula Mágica B y Teleport Powder. Se recomienda comprar el Peticopter para avanzar más rápidamente por el escenario.
 
-# Nivel 11: Castillo de Radactian
+Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan rayos, los cuales deben evitarse. Al final del nivel será necesario abandonar el Peticopter y enfrentarse a Parplin the Pursuer. Tras derrotarlo, Alex obtiene el Onigiri.
+
+## Enemigos que podemos encontrar: 
+- Sasori
+- Flame
+- Parplin the Pursuer (Boss)
+
+## Objetos que podemos encontrar:
+- Baums
+
+# Nivel 11: Castillo de Radaxian
+El nivel se desarrolla en el Castillo de Radaxian, donde Alex debe avanzar a través de caminos laberínticos con pinchos móviles, fantasmas y numerosos bloques destructibles. Es posible subir y bajar escaleras para explorar distintas áreas del castillo.
+
+Durante el recorrido, Alex debe rescatar a Egle resolviendo un puzzle de bloques mediante puñetazos, cuya solución solo se encontraba en el manual del juego. Debido a su extensión, el nivel permite recolectar una gran cantidad de objetos.
+
+Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser derrotado para completar el nivel.
+
+## Enemigos que podemos encontrar: 
+- Ghost
+- Flame
+- Derobat
+- Kaerun
+- Sasori
+
+## Objetos que podemos encontrar:
+- Baums
+- Carta personal al reino de Nibana
+- 
+
 
 # Nivel 12: Ciudad de Radactian
 
@@ -150,4 +197,3 @@ Comenzamos en la selva, justo en frente de una tienda en la cual podremos encont
 # Nivel 16: El castillo de Janken
 
 # Nivel 17: Lago Cragg
-
