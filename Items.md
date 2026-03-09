@@ -6,9 +6,19 @@ Let's the player throw a shockwave when doing a punch. After activeting it, it w
 ## Magic Capsules
 
 ### A
-
+It can be bought for 100 baum. When using it the player will spawn 8 smaller Alex Kidd to help the player fight enemy.
 
 ### B
+It can be bought for 120 baum. When using it a protective shield will surround the player to protect him from enemies but he can't punch with the barrier on.
+
+## Teleport Powder
+It can be bought at the shop for 100 baum. When used the player will get a few second of invensibility to damage of enemies, he can still die when falling on pits or hazards.
+
+## Telepathy Ball
+You can find it around at Radaxian Castle and Mt.Kave it's activated at Janken matches. When active the player will be able to see what the openent is thinking to choose.
+
+##Psychic Wand
+It can be bought at the shop for 120 baums and later it can be found at the Janken House. When using it the player will be able to move freely in any direction in the air but the player won't be able to attack the enemies around.
 
 # Key Items
 
@@ -23,3 +33,5 @@ Obtained when beating Jaken the great
 
 ## Personal Letter to the Kingdom of Nibana
 Can be found at the Radaxian Castle after rescuing Egle. It's requiered to get the Hirotta Stone
+
+## Hirotta Stone
