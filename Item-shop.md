@@ -20,14 +20,3 @@ The items that may appear on the shop are as follows:
 * Pedicopter (at 200 braums).
 * Sukopako Motorcycle (at 200 braums).
 * Extra life (at 500 braums).
-
-| Item  | Price | Icon |
-| ------------- | ------------- | ------------- |
-| Power bracelet  | 100 braums  | ![pw](https://static.wikia.nocookie.net/alex-kidd/images/2/29/PowerBracelet.png/revision/latest?cb=20200629034103) |
-| Teleport powder  | 100 braums  |  |
-| Magic capsule A | 100 braums |  |
-| Magic capsule B | 120 braums |  |
-| Psychic wand | 120 braums |  |
-| Pedicopter | 200 braums |  |
-| Sukopako motorcycle | 200 braums |  |
-| Extra life | 500 braums |  |
