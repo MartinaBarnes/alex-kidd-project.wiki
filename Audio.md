@@ -26,10 +26,12 @@
 | Power Bracelet firing | [Sample](https://www.101soundboards.com/sounds/3000028-10) |
 | Dialogue box deploying | [Sample](https://www.101soundboards.com/sounds/3000036-13) |
 | Rock, paper, scissors! | [Sample](https://www.101soundboards.com/sounds/3000055-14) |
-| Octopus defeated | [Sample](https://www.101soundboards.com/sounds/3000061-15) |
+| Boss (or Octopus) defeated | [Sample](https://www.101soundboards.com/sounds/3000061-15) |
 | Pedicopter firing | [Sample](https://www.101soundboards.com/sounds/3000057-16) |
-| Player falling from destroyed Pedicopter | [Sample](https://www.101soundboards.com/sounds/3000083-18) |
+| Player falling from destroyed vehicle | [Sample](https://www.101soundboards.com/sounds/3000083-18) |
+| Alex clone spawns | [Sample](https://www.101soundboards.com/sounds/3000047-21) |
 | Magic capsule A deployed | [Sample](https://www.101soundboards.com/sounds/3000043-22) |
-| Alex clone spawn | [Sample](https://www.101soundboards.com/sounds/3000047-21) |
 | Alex clone jumps | [Sample](https://www.101soundboards.com/sounds/3000034-23) |
+| Lightning strike | [Sample](https://www.101soundboards.com/sounds/3000084-25) |
 | Player death | [Sample](https://www.101soundboards.com/sounds/3000045-35) |
+| Psychic wand effect | [Sample](https://www.101soundboards.com/sounds/3000049-36) |
