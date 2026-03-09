@@ -10,17 +10,6 @@ At the bottom left corner of the screen there's a money counter, working in the 
 
 # Available items for purchase
 
-The items that may appear on the shop are as follows:
-
-* Power bracelet (at 100 braums).
-* Teleport powder (at 100 braums).
-* Magic capsule A (at 100 braums).
-* Magic capsule B (at 120 braums).
-* Psychic wand (at 120 braums).
-* Pedicopter (at 200 braums).
-* Sukopako Motorcycle (at 200 braums).
-* Extra life (at 500 braums).
-
 | Item  | Price | Icon |
 | ------------- | ------------- | ------------- |
 | Power bracelet  | 100 braums  | <img src="https://static.wikia.nocookie.net/alex-kidd/images/2/29/PowerBracelet.png/revision/latest?cb=20200629034103" height="130"> |
