@@ -183,14 +183,36 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 ## Objetos que podemos encontrar:
 - Baums
 - Carta personal al reino de Nibana
-- 
-
+- Telepathy ball
 
 # Nivel 12: Ciudad de Radactian
+El nivel se desarrolla en una ciudad con varios edificios y bloques. Pronto aparece una tienda donde pueden adquirirse la Cápsula Mágica A, la Cápsula Mágica B y una vida extra.
+
+Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo obtiene el Onigiri, necesario para continuar la aventura.
+
+## Enemigos que podemos encontrar: 
+- Sasori
+- Flame
+- Gooseka the Slippery
+
+## Objetos que podemos encontrar:
+- Baums
+- Cápsula Mágica A
+- Cápsula Mágica B
+- Vida extra
 
 # Nivel 13: Ciudad de Radactian (2)
+El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izquierda. Durante el recorrido debemos evitar chocar con enemigos y bolas rojas. Tras superar esta sección de obstáculos, el nivel llega rápidamente a su final.
+
+## Enemigos que podemos encontrar: 
+- Kaicho
+
+## Objetos que podemos encontrar:
+- Baums
 
 # Nivel 14: Reino de Nibana
+
+
 
 # Nivel 15: Reino de Nibana (2)
 
