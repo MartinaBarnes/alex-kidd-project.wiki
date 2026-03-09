@@ -20,7 +20,7 @@ On this last part, we'll have to swim underwater while avoiding new aquatic enem
 - [Killer Fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
 
 ## Items found
-- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Levels)
+- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop#available-items-for-purchase)
 - Baum bags
 
 # Level 2: Mt. Eternal (2)
