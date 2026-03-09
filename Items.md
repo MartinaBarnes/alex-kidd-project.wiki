@@ -20,6 +20,12 @@ You can find it around at Radaxian Castle and Mt.Kave it's activated at Janken m
 ##Psychic Wand
 It can be bought at the shop for 120 baums and later it can be found at the Janken House. When using it the player will be able to move freely in any direction in the air but the player won't be able to attack the enemies around.
 
+## Bag of baum
+Found in all levels. Gives baums (in game currensy)
+
+## 1Up
+Gives an extra live to the player
+
 # Key Items
 
 ## Medallions
@@ -35,3 +41,7 @@ Obtained when beating Jaken the great
 Can be found at the Radaxian Castle after rescuing Egle. It's requiered to get the Hirotta Stone
 
 ## Hirotta Stone
+Stone the contains the key to finding the gold crown
+
+## Gold crown
+Item found at Craigg Lakeand when obtaining it, the game finishes. 
