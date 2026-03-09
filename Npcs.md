@@ -16,4 +16,16 @@ the queen of Radaxian and biological mother of Alex Kidd.
 ![alt](https://i.postimg.cc/Pfc0fS9C/Patricia.webp)
 
 # Igul
-Alex Kidd's twin brother and later the ruler of Radaxian. He gets saved by Alex Kidd and tells him about
+Alex Kidd's twin brother and later the ruler of Radaxian. He gets saved by Alex Kidd and tells him about the personal letter to the nibana kingdom.
+
+![alt](https://i.postimg.cc/hvqyxYBh/Igultransparent.webp)
+
+# Princess Lora
+Wife of Igul and princess of Radaxia, she was imprisioned by Jaken and saved by Alex Kidd.
+
+![alt](https://i.postimg.cc/jqXQZ2Qr/Nora.webp)
+
+# High Stone
+King of Nibana, gives Alex Kidd the Hirotta Stone after reciving the personal letter to the nibana kingdom.
+
+![alt](https://i.postimg.cc/mktDYmyg/High-Stone.webp)
