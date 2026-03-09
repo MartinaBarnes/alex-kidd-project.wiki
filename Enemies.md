@@ -99,18 +99,31 @@ Originally known as _Daruman_, the Hopper is a daruma doll which moves by jumpin
 There are 2 types of boses in Alex Kidd: In miracle world. First of all they are the regular bosses were you do a 1v1 fight with them, and the Jaken fights were the the boss fight is a match of rock, paper scisor. When beating them, they'll transform into the onigiri to finish the level but when lossing the match they turn you into stone.
 
 ## Gooseka the Slippery
-Appears at Lake Fathom and before the Radaxian Castle and he is a Jaken boss. The first encounter with him it's a regular rock, paper, scisors match were if you win 2 rounds the enemy will be defeted but on his second encounter if you beat 2 of 3 rounds he will throw his head at Alex and to actually beat him the player will need to punch the flying head. 
+Appears at Lake Fathom and before the Radaxian Castle and he is a Janken boss. The first encounter with him it's a regular rock, paper, scisors match were if you win 2 rounds the enemy will be defeted but on his second encounter if you beat 2 of 3 rounds he will throw his head at Alex and to actually beat him the player will need to punch the flying head. 
+
 ![](https://i.postimg.cc/fWf7byJH/Gooseka-rps.webp)
 
 ## Ox
 Found at the end of Village of Namui and he is a regular boss. Ox will sprint to one side to the other of the screen, only changing directions when arriving at the end of it. When getting hit he gets pushed back.
+
 ![alt](https://i.postimg.cc/j57DJgx1/Ox.webp)
 
 ## Chokkina the Sly
-Appears at Mt.Kave and at City of Radaxian adn it's a Jaken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion, while his body is throwing proyectiles.
+Appears at Mt.Kave and at City of Radaxian adn it's a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion, while his body is throwing proyectiles.
+
 ![alt](https://i.postimg.cc/zvYFLRrV/Chokkina-rps.webp)
 
 ## Grizzly Bear
 This boss will round with his sword into the player, this fight is more complciated due the tekkochan found on the trees situted at the background of the boss fight
+
 ![alt](https://i.postimg.cc/JnYWMMVT/Grizzly.webp)
-##
+
+##Parplin the Pursuer
+He appears at Bingoo lowland at the the kingdom of Nibana and he is a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion.
+
+![alt](https://i.postimg.cc/mD1GLKLg/Parplin-rps.webp)
+
+## Jaken the Great
+He is the final Janken boss. At first the fight is only a rock, paper, scissor but after beating him in a Janken match he will throw you bubbles while you have to try getting close to him and punch 3 times his face.
+
+![alt](https://i.postimg.cc/Jzsx28P8/Janken-rps.webp)
