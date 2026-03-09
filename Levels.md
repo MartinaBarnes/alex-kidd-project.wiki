@@ -245,14 +245,24 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 - Sasori
 - Kaerun
 - Ghost
-- 
 
 ## Objetos que podemos encontrar:
 - Baums
 - Power Bracelet
 - Vida extra
+- Teleport Powder
 
 # Nivel 17: Lago Cragg
+Comenzaremos el nivel al borde del agua, desde donde tendremos que saltar para avanzar. A continuación deberemos derrotar al Fishman y continuar por el camino que bloqueaba.
 
+Tras avanzar caeremos en una sala con una puerta dorada. Allí utilizaremos las piedras que hemos reunido durante el juego para abrir el paso. Al hacerlo, accederemos a una nueva sala donde nos espera un puzle.
 
+Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida anteriormente. Si pisamos correctamente las casillas indicadas, conseguiremos la corona. Con ello finalizaremos el videojuego.
 
+## Enemigos que podemos encontrar: 
+- Petit fish
+- Fishman
+
+## Objetos que podemos encontrar:
+- Baums
+- Corona
