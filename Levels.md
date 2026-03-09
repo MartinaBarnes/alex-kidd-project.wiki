@@ -142,6 +142,9 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 
 ## Objetos que podemos encontrar:
 - Baums
+- Sukopako Motorcycle
+- Cápsula Mágica A
+- Psychic Wand
 
 # Nivel 9: La Selva Negra, el lago
 El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante el recorrido debe avanzar rápidamente mientras salta entre bolas rojas, evitando chocar con ellas. Alex también puede lanzar bolas de fuego para defenderse. Pronto encontraremos el onigiri.
@@ -211,11 +214,39 @@ El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izq
 - Baums
 
 # Nivel 14: Reino de Nibana
+Comenzaremos entrando al castillo, donde encontraremos al rey de Nibanna. Nos entregará una Stone Slab y un Onigiri. Este nivel es muy breve.
 
+## Enemigos que podemos encontrar: 
+- no hay
 
+## Objetos que podemos encontrar:
+- Stone Slab
 
 # Nivel 15: Reino de Nibana (2)
+Comenzaremos a pocos pasos de una tienda donde encontraremos Sukopako Motorcycle, Power Bracelet y Psychic Wand. Conviene comprarlo todo, ya que estamos cerca del final del juego; pero prioriza la Sukopako Motorcycle, ya que en este nivel es conveniente equiparla para avanzar más rápido.
+
+Al final del nivel encontraremos también un Power Bracelet. Durante el recorrido lucharemos contra Parplin the Pursuer; al derrotarlo, conseguiremos el Onigiri.
+
+## Enemigos que podemos encontrar: 
+- Sasori
+- Parplin the Pursuer (Boss)
+
+## Objetos que podemos encontrar:
+- Baums
+- Sukopako Motorcycle
+- Power Bracelet
+- Psychic Wand
 
 # Nivel 16: El castillo de Janken
+Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico tambien y podremos enfrentar y encontrar diferentes objetos, incluso en algunas zonas tendremos que ir agachados para poder obtener objetos como el Power Bracelet. También encontraremos bloques que al pisarlos desaparecen, y muchos tipos de puzzles y parkours diferentes. Es muy facil no tener cuidado y dejar muchos objetos atrás. Al final tendremos que derrotar a Janken en una sala. Al derrotarlo se petrificará. Podremos entrar a una habitacion sobre esa sala donde encontraremos a la prometida de Alex, la princesa Lora que nos entregará el onigiri.
+
+## Enemigos que podemos encontrar: 
+
+
+## Objetos que podemos encontrar:
+
+
+
+
 
 # Nivel 17: Lago Cragg
