@@ -29,3 +29,23 @@ Wife of Igul and princess of Radaxia, she was imprisioned by Jaken and saved by 
 King of Nibana, gives Alex Kidd the Hirotta Stone after reciving the personal letter to the nibana kingdom.
 
 ![alt](https://i.postimg.cc/mktDYmyg/High-Stone.webp)
+
+## Gooseka the Slippery
+Appears at Lake Fathom and before the Radaxian Castle and he is a Janken boss. The first encounter with him it's a regular rock, paper, scisors match were if you win 2 rounds the enemy will be defeted but on his second encounter if you beat 2 of 3 rounds he will throw his head at Alex and to actually beat him the player will need to punch the flying head. 
+
+![](https://i.postimg.cc/fWf7byJH/Gooseka-rps.webp)
+
+## Chokkina the Sly
+Appears at Mt.Kave and at City of Radaxian adn it's a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion, while his body is throwing proyectiles.
+
+![alt](https://i.postimg.cc/zvYFLRrV/Chokkina-rps.webp)
+
+##Parplin the Pursuer
+He appears at Bingoo lowland at the the kingdom of Nibana and he is a Janken boss. His first fight is only a rock, paper, scissor but the second one appart from the Jaken match he will throw his head at you, doing a swinging motion.
+
+![alt](https://i.postimg.cc/mD1GLKLg/Parplin-rps.webp)
+
+## Jaken the Great
+He is the final Janken boss. At first the fight is only a rock, paper, scissor but after beating him in a Janken match he will throw you bubbles while you have to try getting close to him and punch 3 times his face.
+
+![alt](https://i.postimg.cc/Jzsx28P8/Janken-rps.webp)
