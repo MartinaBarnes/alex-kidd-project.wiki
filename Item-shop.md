@@ -24,10 +24,10 @@ The items that may appear on the shop are as follows:
 | Item  | Price | Icon |
 | ------------- | ------------- | ------------- |
 | Power bracelet  | 100 braums  | <img src="https://static.wikia.nocookie.net/alex-kidd/images/2/29/PowerBracelet.png/revision/latest?cb=20200629034103" height="130"> |
-| Teleport powder  | 100 braums  | ![](https://static.wikia.nocookie.net/alex-kidd/images/8/83/TeleportPowder.jpg/revision/latest?cb=20200704032836) |
-| Magic capsule A | 100 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/e/ed/MagicCapsuleA.jpg/revision/latest?cb=20200630022418) |
-| Magic capsule B | 120 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/3/3d/MagicCapsuleB.jpg/revision/latest?cb=20200630022517) |
-| Psychic wand | 120 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/a/a8/HermitWand.png/revision/latest?cb=20200704034807) |
-| Pedicopter | 200 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/f/fd/Helicopter.png/revision/latest?cb=20130808042048) |
-| Sukopako motorcycle | 200 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/7/7c/Sukopako.jpg/revision/latest?cb=20200621032034) |
-| Extra life (1UP) | 500 braums | ![](https://static.wikia.nocookie.net/alex-kidd/images/c/c2/1UP.jpg/revision/latest?cb=20200704034126) |
+| Teleport powder  | 100 braums  | <img src="https://static.wikia.nocookie.net/alex-kidd/images/8/83/TeleportPowder.jpg/revision/latest?cb=20200704032836" height="130"> |
+| Magic capsule A | 100 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/e/ed/MagicCapsuleA.jpg/revision/latest?cb=20200630022418" height="130"> |
+| Magic capsule B | 120 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/3/3d/MagicCapsuleB.jpg/revision/latest?cb=20200630022517" height="130"> |
+| Psychic wand | 120 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/a/a8/HermitWand.png/revision/latest?cb=20200704034807" height="130"> |
+| Pedicopter | 200 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/f/fd/Helicopter.png/revision/latest?cb=20130808042048" height="130"> |
+| Sukopako motorcycle | 200 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/7/7c/Sukopako.jpg/revision/latest?cb=20200621032034" height="130"> |
+| Extra life (1UP) | 500 braums | <img src="https://static.wikia.nocookie.net/alex-kidd/images/c/c2/1UP.jpg/revision/latest?cb=20200704034126" height="130"> |
