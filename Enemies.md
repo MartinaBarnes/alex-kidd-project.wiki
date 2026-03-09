@@ -58,7 +58,9 @@ TODO:
 
 # Bat
 
-TODO:
+![Image of a Bat](https://i.postimg.cc/DWG1YxdY/Captura-de-pantalla-2026-03-09-082953.png)
+
+Originally known as _Derobat_, the Bat is a small brown bat which moves from side to side in a wave-like pattern, changing directions when hitting a wall.
 
 # Monkey
 
@@ -69,5 +71,17 @@ TODO:
 TODO:
 
 # Flame
+
+![Image of a Flame](https://i.postimg.cc/zVLZMh6m/Captura-de-pantalla-2026-03-09-083113.png)
+
+The Flame is a flame with eyes that act as an obstacle, since it's indestructible. It can either be stationary or move predictably.
+
+There are three variants:
+
+- Stationary.
+- Moving in circles.
+- Moving from side to side, changing directions after hitting a wall or an edge.
+
+# Hopper
 
 TODO:
