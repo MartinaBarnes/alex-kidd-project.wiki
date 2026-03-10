@@ -242,6 +242,8 @@ The level begins with Alex using the Peticopter, moving from right to left. Duri
 # Level 14: Kingdom of Nibana
 We will start by entering the castle, where we will find the King of Nibanna. He will give us a Stone Slab and an Onigiri. This level is very short.
 
+<img width="865" height="648" alt="image" src="https://github.com/user-attachments/assets/feeddfea-3637-4d59-86f4-907def67f10f" />
+
 ## Enemies encountered
 - None
 
@@ -253,7 +255,7 @@ We will start a few steps from a shop where the Sukopako Motorcycle, Power Brace
 
 At the end of the level, we will also find a Power Bracelet. During the journey, we will fight Parplin the Pursuer; upon defeating him, we will obtain the rice ball.
 
-<img width="865" height="648" alt="image" src="https://github.com/user-attachments/assets/feeddfea-3637-4d59-86f4-907def67f10f" />
+<img width="866" height="650" alt="image" src="https://github.com/user-attachments/assets/3904be22-7617-4ff7-afa4-a620b048ca8b" />
 
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -270,7 +272,7 @@ We will start at the entrance of Janken Castle. This level is also very labyrint
 
 At the end, we must defeat Janken in a room. Upon defeating him, he will turn to stone. We can then enter a room above that chamber, where we will find Alex’s fiancée, Princess Lora, who will give us the rice ball.
 
-<img width="866" height="650" alt="image" src="https://github.com/user-attachments/assets/3904be22-7617-4ff7-afa4-a620b048ca8b" />
+<img width="865" height="652" alt="image" src="https://github.com/user-attachments/assets/d0879189-6684-4fb9-bd10-6777611ccffa" />
 
 ## Enemies encountered
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
@@ -292,7 +294,7 @@ After advancing, we will fall into a room with a golden door. There, we will use
 
 This puzzle must be solved by following the instructions from the previously obtained Stone Slab. If we step on the indicated tiles correctly, we will obtain the crown. This will mark the final of the game.
 
-<img width="865" height="652" alt="image" src="https://github.com/user-attachments/assets/d0879189-6684-4fb9-bd10-6777611ccffa" />
+<img width="867" height="652" alt="image" src="https://github.com/user-attachments/assets/ef3285b2-894e-44b6-9fd9-3c55cb11ef17" />
 
 ## Enemies encountered
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
