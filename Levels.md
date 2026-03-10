@@ -182,6 +182,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
+- [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
