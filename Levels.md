@@ -38,9 +38,9 @@ At the end of the level, we'll lose our bike before facing Gooseka the Slippery 
 
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Sukopako Motorcycle
-- Power Bracelet
-- Teleport Powder
+- [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 3: Lago profundo
 El nivel comienza en una zona acuática. A la izquierda encontraremos una caja amarilla con un signo de interrogación violeta que contiene una vida extra, representada por un Alex Kidd pequeño.
@@ -60,7 +60,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Vida extra
+- [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 4: Hombre de la isla Nurari
 En este nivel comenzaremos saltando sobre varias burbujas azules y rojas que funcionan como plataformas. Tras superar esta zona, llegaremos a un pequeño tramo donde encontraremos lava; si caemos en ella moriremos inmediatamente.
@@ -75,7 +75,7 @@ Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el P
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Peticopter
+- [Peticopter](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 5: Hombre de la isla Nurari (2)
 En este nivel comenzaremos utilizando el Peticopter. Durante el recorrido deberemos evitar caer al agua o chocar contra los enemigos y las bolas rojas, ya que esto provocará que perdamos el vehículo y muramos.
@@ -126,9 +126,9 @@ AQUI HAY UN SECRETO
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Power Bracelet
-- Telepathy Ball
-- Vida extra
+- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Telepathy Ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
+- [Vida extra](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 8: La Selva Negra
 El nivel comienza en la selva, frente a una tienda donde pueden comprarse varios objetos, entre ellos la Sukopako Motorcycle, la Cápsula Mágica A y la Psychic Wand. Se recomienda adquirir la motocicleta para avanzar con mayor rapidez y superar las numerosas secciones con saltos y pinchos.
@@ -142,9 +142,9 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Sukopako Motorcycle
-- Cápsula Mágica A
-- Psychic Wand
+- [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Cápsula Mágica A](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 9: La Selva Negra, el lago
 El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante el recorrido debe avanzar rápidamente mientras salta entre bolas rojas, evitando chocar con ellas. Alex también puede lanzar bolas de fuego para defenderse. Pronto encontraremos el onigiri.
@@ -185,8 +185,8 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Carta personal al reino de Nibana
-- Telepathy ball
+- [Personal Letter to the Kingdom of Nibana](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#personal-letter-to-the-kingdom-of-nibana)
+- [Telepathy ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
 
 # Nivel 12: Ciudad de Radactian
 El nivel se desarrolla en una ciudad con varios edificios y bloques. Pronto aparece una tienda donde pueden adquirirse la Cápsula Mágica A, la Cápsula Mágica B y una vida extra.
@@ -200,9 +200,9 @@ Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo o
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Cápsula Mágica A
-- Cápsula Mágica B
-- Vida extra
+- [Cápsula Mágica A](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Cápsula Mágica B](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 13: Ciudad de Radactian (2)
 El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izquierda. Durante el recorrido debemos evitar chocar con enemigos y bolas rojas. Tras superar esta sección de obstáculos, el nivel llega rápidamente a su final.
@@ -220,7 +220,7 @@ Comenzaremos entrando al castillo, donde encontraremos al rey de Nibanna. Nos en
 - no hay
 
 ## Objetos que podemos encontrar:
-- Stone Slab
+- [Hirotta Stone](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#hirotta-stone)
 
 # Nivel 15: Reino de Nibana (2)
 Comenzaremos a pocos pasos de una tienda donde encontraremos Sukopako Motorcycle, Power Bracelet y Psychic Wand. Conviene comprarlo todo, ya que estamos cerca del final del juego; pero prioriza la Sukopako Motorcycle, ya que en este nivel es conveniente equiparla para avanzar más rápido.
@@ -233,9 +233,9 @@ Al final del nivel encontraremos también un Power Bracelet. Durante el recorrid
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Sukopako Motorcycle
-- Power Bracelet
-- Psychic Wand
+- [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 16: El castillo de Janken
 Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico tambien y podremos enfrentar y encontrar diferentes objetos, incluso en algunas zonas tendremos que ir agachados para poder obtener objetos como el Power Bracelet. También encontraremos bloques que al pisarlos desaparecen, y muchos tipos de puzzles y parkours diferentes. Es muy facil no tener cuidado y dejar muchos objetos atrás. Al final tendremos que derrotar a Janken en una sala. Al derrotarlo se petrificará. Podremos entrar a una habitacion sobre esa sala donde encontraremos a la prometida de Alex, la princesa Lora que nos entregará el onigiri.
@@ -249,9 +249,9 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Power Bracelet
-- Vida extra
-- Teleport Powder
+- [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+- [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#teleport-powder)
 
 # Nivel 17: Lago Cragg
 Comenzaremos el nivel al borde del agua, desde donde tendremos que saltar para avanzar. A continuación deberemos derrotar al Fishman y continuar por el camino que bloqueaba.
@@ -266,4 +266,4 @@ Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida
 
 ## Objetos que podemos encontrar:
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
-- Corona
+- [Gold crown](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#gold-crown)
