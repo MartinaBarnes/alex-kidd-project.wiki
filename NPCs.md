@@ -26,7 +26,9 @@ Wife of Igul and princess of Radaxia, she was imprisioned by Janken and saved by
 ![alt](https://i.postimg.cc/jqXQZ2Qr/Nora.webp)
 
 # Village Elder
-https://alex-kidd.fandom.com/wiki/Village_Elder
+Elder who watches the village of Namui. When defeding the ox he tell him about igul.
+
+![alt](https://i.postimg.cc/nzm9Zzgt/Village-Elder.webp)
 
 # High Stone
 King of Nibana, gives Alex Kidd the Hirotta Stone after reciving the personal letter to the nibana kingdom.
@@ -39,7 +41,7 @@ Appears at Lake Fathom and before the Radaxian Castle and he is a Janken boss.
 ![](https://i.postimg.cc/fWf7byJH/Gooseka-rps.webp)
 
 # Chokkina the Sly
-Appears at Mt.Kave and at City of Radaxian adn it's a Janken boss.
+Appears at Mt.Kave and at City of Radaxian and it's a Janken boss.
 
 ![alt](https://i.postimg.cc/zvYFLRrV/Chokkina-rps.webp)
 
