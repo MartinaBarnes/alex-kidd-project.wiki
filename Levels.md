@@ -121,7 +121,7 @@ AQUI HAY UN SECRETO
 - Derobat
 - Sasori
 - Flame
-- Ghost
+-[Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Chokkina the Clever (Boss)
 
 ## Objetos que podemos encontrar:
