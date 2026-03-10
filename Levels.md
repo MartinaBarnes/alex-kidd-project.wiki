@@ -122,7 +122,7 @@ AQUI HAY UN SECRETO
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
-- Chokkina the Clever (Boss)
+- [Chokkina the Sly (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#chokkina-the-sly)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -138,7 +138,7 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 ## Enemigos que podemos encontrar: 
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
-- Grizzly Bear (Boss)
+- [Grizzly Bear (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#grizzly-bear)
 
 ## Objetos que podemos encontrar:
 - Baums
