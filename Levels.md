@@ -118,7 +118,7 @@ AQUI HAY UN SECRETO
 
 ## Enemigos que podemos encontrar: 
 - [Rolling Rock](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#rolling-rock)
-- Derobat
+- [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
@@ -136,7 +136,7 @@ El nivel comienza en la selva, frente a una tienda donde pueden comprarse varios
 Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos. Tras vencerlo, el enemigo entregará el Onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Derobat
+- [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Grizzly Bear
 
@@ -179,7 +179,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 ## Enemigos que podemos encontrar: 
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Flame
-- Derobat
+- [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
