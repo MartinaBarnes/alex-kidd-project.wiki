@@ -56,7 +56,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - [Killer fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -71,7 +71,7 @@ Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el P
 
 ## Enemigos que podemos encontrar: 
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -102,7 +102,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 
 ## Enemigos que podemos encontrar: 
 - Daruman
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
 - Ox
 
@@ -119,7 +119,7 @@ AQUI HAY UN SECRETO
 ## Enemigos que podemos encontrar: 
 - Rolling Rock
 - Derobat
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Chokkina the Clever (Boss)
@@ -162,7 +162,7 @@ El nivel comienza frente a una tienda donde pueden adquirirse el Peticopter, la 
 Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan rayos, los cuales deben evitarse. Al final del nivel será necesario abandonar el Peticopter y enfrentarse a Parplin the Pursuer. Tras derrotarlo, Alex obtiene el Onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
 - Parplin the Pursuer (Boss)
 
@@ -181,7 +181,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 - Flame
 - Derobat
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -194,7 +194,7 @@ El nivel se desarrolla en una ciudad con varios edificios y bloques. Pronto apar
 Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo obtiene el Onigiri, necesario para continuar la aventura.
 
 ## Enemigos que podemos encontrar: 
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
 - Gooseka the Slippery
 
@@ -228,7 +228,7 @@ Comenzaremos a pocos pasos de una tienda donde encontraremos Sukopako Motorcycle
 Al final del nivel encontraremos también un Power Bracelet. Durante el recorrido lucharemos contra Parplin the Pursuer; al derrotarlo, conseguiremos el Onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Parplin the Pursuer (Boss)
 
 ## Objetos que podemos encontrar:
@@ -242,7 +242,7 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 
 ## Enemigos que podemos encontrar: 
 - Flame
-- Sasori
+- [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 
