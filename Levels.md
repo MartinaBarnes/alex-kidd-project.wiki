@@ -104,7 +104,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 - Daruman
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
-- Ox
+- Ox (Boss)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -117,7 +117,7 @@ También aparecen cajas peligrosas con calaveras y un bloque que libera un fanta
 AQUI HAY UN SECRETO
 
 ## Enemigos que podemos encontrar: 
-- Rolling Rock
+- [Rolling Rock](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#rolling-rock)
 - Derobat
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - Flame
