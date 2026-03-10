@@ -42,80 +42,80 @@ At the end of the level, we'll lose our bike before facing Gooseka the Slippery 
 - [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 3: Lago profundo
-El nivel comienza en una zona acuática. A la izquierda encontraremos una caja amarilla con un signo de interrogación violeta que contiene una vida extra, representada por un Alex Kidd pequeño.
+The level begins in a water area. On the left, we will find a yellow question mark box with a purple outline containing an extra life, represented by a small Alex Kidd.
 
-Al avanzar por el agua aparecerá un enemigo con forma de pulpo. Para derrotarlo tendremos que destruir poco a poco las bolas rojas que lo rodean. Una vez eliminado, podremos entrar por el hueco donde se encontraba y continuar el camino.
+As we move through the water, an octopus-shaped enemy will appear. To defeat it, we must gradually destroy the red balls surrounding it. Once defeated, we can enter the hole where it was and continue along the path.
 
-Después deberemos avanzar hacia la derecha, esquivando o derrotando a los enemigos que aparezcan durante el recorrido. Al final de la zona acuática llegaremos a una parte de tierra firme donde encontraremos numerosos Baums.
+Next, we need to move to the right, avoiding or defeating any enemies that appear along the way. At the end of the water area, we will reach a stretch of solid ground where numerous Baums can be found.
 
-En esta última parte del nivel tendremos que enfrentarnos a varios enemigos antes de llegar al final. Allí encontraremos el Onigiri y otra vida extra. Sin embargo, las bolas rojas no pueden ser destruidas, por lo que tendremos que evitarlas.
+In the final part of the level, we will face several enemies before reaching the end. There, we will find the Onigiri and another extra life. However, the red balls cannot be destroyed, so we must avoid them.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Octopus](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#octopus)
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - [Killer fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 4: Hombre de la isla Nurari
-En este nivel comenzaremos saltando sobre varias burbujas azules y rojas que funcionan como plataformas. Tras superar esta zona, llegaremos a un pequeño tramo donde encontraremos lava; si caemos en ella moriremos inmediatamente.
+In this level, we will start by jumping across several blue and red bubbles that act as platforms. After passing this section, we will reach a short area with lava; if we fall into it, we will die instantly.
 
-Continuando el recorrido, tendremos que seguir saltando entre plataformas hasta llegar a otro tramo con lava. Después de superarlo, aparecerán diferentes enemigos que tendremos que esquivar o derrotar para poder continuar.
+Continuing along the path, we must keep jumping between platforms to reach another stretch of lava. After passing it, various enemies will appear that we need to either avoid or defeat in order to proceed.
 
-Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el Peticopter. Tras hablar con él y recoger el Peticopter, podremos recoger el Onigiri que marca el final del nivel.
+At the end of the level, we will meet Saint Nurari, who will give us the Peticopter. After talking to him and collecting the Peticopter, we can pick up the Onigiri that marks the end of the level.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Peticopter](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 5: Hombre de la isla Nurari (2)
-En este nivel comenzaremos utilizando el Peticopter. Durante el recorrido deberemos evitar caer al agua o chocar contra los enemigos y las bolas rojas, ya que esto provocará que perdamos el vehículo y muramos.
+In this level, we will start by using the Peticopter. During the journey, we must avoid falling into the water or colliding with enemies and red balls, as doing so will cause us to lose the vehicle and die.
 
-Mientras avanzamos podremos colocarnos sobre  las bolas rojas y disparar a los enemigos o simplemente esquivarlos. Será importante controlar bien la altura del Peticopter para evitar los obstáculos que aparecen a lo largo del camino.
+As we progress, we can land on the red balls and either shoot at enemies or simply avoid them. It is important to carefully control the height of the Peticopter to avoid the obstacles that appear along the way.
 
-Tras avanzar durante un tiempo por el nivel, finalmente llegaremos al Onigiri.
+After moving through the level for a while, we will finally reach the Onigiri.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 6: La ciudad de Namui
-Al comenzar el nivel encontraremos una tienda justo enfrente. Es recomendable comprar el Peticopter, ya que nos permitirá avanzar más rápidamente por el escenario y recoger una mayor cantidad de Baums.
+At the beginning of the level, we will find a shop right in front of us. It is recommended to buy the Peticopter, as it will allow us to move faster through the stage and collect more Baums.
 
-El escenario presenta el paisaje de una ciudad o un pequeño pueblo, con varios edificios a lo largo del recorrido. También encontraremos cajas con el símbolo de una calavera, las cuales es mejor evitar.
+The stage is set in a city or small town, with several buildings along the way. We will also encounter boxes with a skull symbol, which are best avoided.
 
-Más adelante veremos una bola de fuego girando alrededor de una caja amarilla con un signo de interrogación violeta. Esta caja contiene una vida extra.
+Further along, we will see a fireball rotating around a yellow question mark box with a purple outline. This box contains an extra life.
 
-Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger muchos de los Baums que aparecen en el nivel. Al final del recorrido tendremos que abandonar el Peticopter y enfrentarnos a un toro, al que deberemos derrotar golpeándolo varias veces. Tras vencerlo, hablaremos con Saint Nurari, quien nos entregará el Onigiri que marca el final del nivel.
+Thanks to the Peticopter, we can avoid most enemies and collect many of the Baums in the level. At the end of the stage, we must leave the Peticopter and face a bull, which we need to defeat by hitting it several times. After defeating it, we will talk to Saint Nurari, who will give us the Onigiri that marks the end of the level.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Hopper](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#hopper)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Ox (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ox)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 7: Montaña Kave
-El nivel se desarrolla en el interior de una montaña con numerosos enemigos, bloques destructibles y tramos de lava. Durante el recorrido se pueden obtener objetos como el anillo de fuego y la Telepathy Ball, además de una vida extra al activar un bloque especial que abre un camino oculto.
+The level takes place inside a mountain with numerous enemies, destructible blocks, and stretches of lava. Along the way, items such as the Fire Ring and the Telepathy Ball can be obtained, as well as an extra life by activating a special block that opens a hidden path.
 
-También aparecen cajas peligrosas con calaveras y un bloque que libera un fantasma, por lo que es necesario avanzar con precaución. Tras superar el último tramo de lava, el nivel finaliza con un desafío de piedra, papel o tijera contra Chokkina the Sly, y al ganar se obtiene el onigiri.
+There are also dangerous skull boxes and a block that releases a ghost, so it is necessary to proceed with caution. After passing the final lava section, the level ends with a rock-paper-scissors challenge against Chokkina the Sly, and winning grants the rice ball.
 
 AQUI HAY UN SECRETO
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Rolling Rock](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#rolling-rock)
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -123,59 +123,59 @@ AQUI HAY UN SECRETO
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - [Chokkina the Sly (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#chokkina-the-sly)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Telepathy Ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
 - [Vida extra](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 8: La Selva Negra
-El nivel comienza en la selva, frente a una tienda donde pueden comprarse varios objetos, entre ellos la Sukopako Motorcycle, la Cápsula Mágica A y la Psychic Wand. Se recomienda adquirir la motocicleta para avanzar con mayor rapidez y superar las numerosas secciones con saltos y pinchos.
+The level begins in the jungle, in front of a shop where several items can be purchased, including the Sukopako Motorcycle, Magic Capsule A, and the Psychic Wand. It is recommended to get the motorcycle to move faster and overcome the numerous sections with jumps and spikes.
 
-Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos. Tras vencerlo, el enemigo entregará el Onigiri.
+At the end of the level, Grizzly Bear appears, whom Alex must defeat with punches. After defeating him, the enemy will drop the rice ball.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - [Grizzly Bear (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#grizzly-bear)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Cápsula Mágica A](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 9: La Selva Negra, el lago
-El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante el recorrido debe avanzar rápidamente mientras salta entre bolas rojas, evitando chocar con ellas. Alex también puede lanzar bolas de fuego para defenderse. Pronto encontraremos el onigiri.
+The level begins with Alex moving on a motorboat over the water. During the journey, he must move quickly while jumping between red balls, avoiding collisions with them. Alex can also throw fireballs to defend himself. Soon, we will reach the rice ball.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 10: Tierras bajas de Bingoo
-El nivel comienza frente a una tienda donde pueden adquirirse el Peticopter, la Cápsula Mágica B y Teleport Powder. Se recomienda comprar el Peticopter para avanzar más rápidamente por el escenario.
+The level begins in front of a shop where the Peticopter, Magic Capsule B, and Teleport Powder can be purchased. It is recommended to buy the Peticopter to move faster through the stage.
 
-Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan rayos, los cuales deben evitarse. Al final del nivel será necesario abandonar el Peticopter y enfrentarse a Parplin the Pursuer. Tras derrotarlo, Alex obtiene el Onigiri.
+During the journey, there are several stretches of green sludge and clouds that shoot lightning, which must be avoided. At the end of the level, it is necessary to leave the Peticopter and face Parplin the Pursuer. After defeating him, Alex obtains the Onigiri.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 11: Castillo de Radaxian
-El nivel se desarrolla en el Castillo de Radaxian, donde Alex debe avanzar a través de caminos laberínticos con pinchos móviles, fantasmas y numerosos bloques destructibles. Es posible subir y bajar escaleras para explorar distintas áreas del castillo.
+The level takes place in the Castle of Radaxian, where Alex must navigate through maze-like paths filled with moving spikes, ghosts, and numerous destructible blocks. It is possible to go up and down stairs to explore different areas of the castle.
 
-Durante el recorrido, Alex debe rescatar a Egle resolviendo un puzzle de bloques mediante puñetazos, cuya solución solo se encontraba en el manual del juego. Debido a su extensión, el nivel permite recolectar una gran cantidad de objetos.
+During the journey, Alex must rescue Egle by solving a block puzzle using punches, the solution to which was only found in the game manual. Due to its size, the level allows for collecting a large number of items.
 
-Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser derrotado para completar el nivel.
+At the end of the castle, Alex faces Gooseka the Slippery, who must be defeated to complete the level.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
@@ -183,87 +183,89 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Personal Letter to the Kingdom of Nibana](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#personal-letter-to-the-kingdom-of-nibana)
 - [Telepathy ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
 
 # Nivel 12: Ciudad de Radactian
-El nivel se desarrolla en una ciudad con varios edificios y bloques. Pronto aparece una tienda donde pueden adquirirse la Cápsula Mágica A, la Cápsula Mágica B y una vida extra.
+The level takes place in a city with several buildings and blocks. Soon, a shop appears where Magic Capsule A, Magic Capsule B, and an extra life can be purchased.
 
-Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo obtiene el Onigiri, necesario para continuar la aventura.
+After progressing a short distance, Alex faces Gooseka the Slippery, and upon defeating him, obtains the Onigiri, which is necessary to continue the adventure.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Cápsula Mágica A](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Cápsula Mágica B](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 13: Ciudad de Radactian (2)
-El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izquierda. Durante el recorrido debemos evitar chocar con enemigos y bolas rojas. Tras superar esta sección de obstáculos, el nivel llega rápidamente a su final.
+The level begins with Alex using the Peticopter, moving from right to left. During the journey, we must avoid colliding with enemies and red balls. After overcoming this obstacle section, the level quickly reaches its end.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 14: Reino de Nibana
-Comenzaremos entrando al castillo, donde encontraremos al rey de Nibanna. Nos entregará una Stone Slab y un Onigiri. Este nivel es muy breve.
+We will start by entering the castle, where we will find the King of Nibanna. He will give us a Stone Slab and an Onigiri. This level is very short.
 
-## Enemigos que podemos encontrar: 
-- no hay
+## Enemies encountered
+- None
 
-## Objetos que podemos encontrar:
+## Items found
 - [Hirotta Stone](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#hirotta-stone)
 
 # Nivel 15: Reino de Nibana (2)
-Comenzaremos a pocos pasos de una tienda donde encontraremos Sukopako Motorcycle, Power Bracelet y Psychic Wand. Conviene comprarlo todo, ya que estamos cerca del final del juego; pero prioriza la Sukopako Motorcycle, ya que en este nivel es conveniente equiparla para avanzar más rápido.
+We will start a few steps from a shop where the Sukopako Motorcycle, Power Bracelet, and Psychic Wand can be found. It is recommended to buy everything, as we are near the end of the game; however, prioritize the Sukopako Motorcycle, since it is useful to have equipped in this level to move faster.
 
-Al final del nivel encontraremos también un Power Bracelet. Durante el recorrido lucharemos contra Parplin the Pursuer; al derrotarlo, conseguiremos el Onigiri.
+At the end of the level, we will also find a Power Bracelet. During the journey, we will fight Parplin the Pursuer; upon defeating him, we will obtain the rice ball.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Sukopako Motorcycle](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
 # Nivel 16: El castillo de Janken
-Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico tambien y podremos enfrentar y encontrar diferentes objetos, incluso en algunas zonas tendremos que ir agachados para poder obtener objetos como el Power Bracelet. También encontraremos bloques que al pisarlos desaparecen, y muchos tipos de puzzles y parkours diferentes. Es muy facil no tener cuidado y dejar muchos objetos atrás. Al final tendremos que derrotar a Janken en una sala. Al derrotarlo se petrificará. Podremos entrar a una habitacion sobre esa sala donde encontraremos a la prometida de Alex, la princesa Lora que nos entregará el onigiri.
+We will start at the entrance of Janken Castle. This level is also very labyrinthine, and we can encounter and find various items; in some areas, we will need to crouch to obtain objects such as the Power Bracelet. We will also find blocks that disappear when stepped on, along with many different types of puzzles and parkour challenges. It is very easy to be careless and leave many items behind.
 
-## Enemigos que podemos encontrar: 
+At the end, we must defeat Janken in a room. Upon defeating him, he will turn to stone. We can then enter a room above that chamber, where we will find Alex’s fiancée, Princess Lora, who will give us the rice ball.
+
+## Enemies encountered
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - [Jaken the Great (Final Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#jaken-the-great)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#teleport-powder)
 
 # Nivel 17: Lago Cragg
-Comenzaremos el nivel al borde del agua, desde donde tendremos que saltar para avanzar. A continuación deberemos derrotar al Fishman y continuar por el camino que bloqueaba.
+We will start the level at the edge of the water, from where we must jump to progress. Next, we will need to defeat the Fishman and continue along the path he was blocking.
 
-Tras avanzar caeremos en una sala con una puerta dorada. Allí utilizaremos las piedras que hemos reunido durante el juego para abrir el paso. Al hacerlo, accederemos a una nueva sala donde nos espera un puzle.
+After advancing, we will fall into a room with a golden door. There, we will use the stones we have collected throughout the game to open the way. By doing so, we will access a new room where a puzzle awaits us.
 
-Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida anteriormente. Si pisamos correctamente las casillas indicadas, conseguiremos la corona. Con ello finalizaremos el videojuego.
+This puzzle must be solved by following the instructions from the previously obtained Stone Slab. If we step on the indicated tiles correctly, we will obtain the crown. This will mark the final of the game.
 
-## Enemigos que podemos encontrar: 
+## Enemies encountered
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - [Merman](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#merman)
 
-## Objetos que podemos encontrar:
+## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Gold crown](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#gold-crown)
