@@ -34,7 +34,7 @@ At the end of the level, we'll lose our bike before facing Gooseka the Slippery 
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster Frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
-- Gooseka the Slippery (Boss)
+- [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
 ## Items found
 - Baum bags
@@ -138,7 +138,7 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 ## Enemigos que podemos encontrar: 
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
-- Grizzly Bear
+- Grizzly Bear (Boss)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -196,7 +196,7 @@ Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo o
 ## Enemigos que podemos encontrar: 
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
-- Gooseka the Slippery
+- [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
 ## Objetos que podemos encontrar:
 - Baums
