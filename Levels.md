@@ -229,7 +229,7 @@ Al final del nivel encontraremos también un Power Bracelet. Durante el recorrid
 
 ## Enemigos que podemos encontrar: 
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
-- Parplin the Pursuer (Boss)
+- [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
 ## Objetos que podemos encontrar:
 - Baums
