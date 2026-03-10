@@ -164,7 +164,7 @@ Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan r
 ## Enemigos que podemos encontrar: 
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
-- Parplin the Pursuer (Boss)
+- [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
 ## Objetos que podemos encontrar:
 - Baums
