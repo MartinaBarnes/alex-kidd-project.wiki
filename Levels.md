@@ -52,7 +52,7 @@ Después deberemos avanzar hacia la derecha, esquivando o derrotando a los enemi
 En esta última parte del nivel tendremos que enfrentarnos a varios enemigos antes de llegar al final. Allí encontraremos el Onigiri y otra vida extra. Sin embargo, las bolas rojas no pueden ser destruidas, por lo que tendremos que evitarlas.
 
 ## Enemigos que podemos encontrar: 
-- Tentacles
+- [Octopus](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#octopus)
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - [Killer fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
