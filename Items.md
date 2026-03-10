@@ -1,30 +1,14 @@
-Items are objects that can be picked up on the world or purchased in a shop. If they appear in the world by breaking a box, they will disappear after a brief moment if the player does not pick it up in time.
-
-## Power Bracelet
-Let's the player throw a shockwave when doing a punch. After activeting it, it will last until the next level starts or until the player loses one life. It can be found it the shop and on boxes.
-
-## Magic Capsules
-
-### A
-It can be bought for 100 baum. When using it the player will spawn 8 smaller Alex Kidd to help the player fight enemy.
-
-### B
-It can be bought for 120 baum. When using it a protective shield will surround the player to protect him from enemies but he can't punch with the barrier on.
-
-## Teleport Powder
-It can be bought at the shop for 100 baum. When used the player will get a few second of invensibility to damage of enemies, he can still die when falling on pits or hazards.
+Items are objects that can be picked up on the world. If they appear in the world by breaking a box, they will disappear after a brief moment if the player does not pick it up in time.
 
 ## Telepathy Ball
 You can find it around at Radaxian Castle and Mt.Kave it's activated at Janken matches. When active the player will be able to see what the openent is thinking to choose.
 
-##Psychic Wand
-It can be bought at the shop for 120 baums and later it can be found at the Janken House. When using it the player will be able to move freely in any direction in the air but the player won't be able to attack the enemies around.
+![alt](https://i.postimg.cc/0jCkqWRk/Telepathy_Ball.webp)
 
-## Bag of baum
+## Bag of braum
 Found in all levels. Gives baums (in game currensy)
 
-## 1Up
-Gives an extra live to the player
+![alt](https://i.postimg.cc/7hNHys8w/Money_Bag.webp)
 
 # Key Items
 
@@ -34,14 +18,24 @@ Items needed to open the door at Craigg Lake.
 ### Sun medallion
 Obtained at the start of the story
 
+![alt](https://i.postimg.cc/RhTSzs5C/Sun_Medallion.webp)
+
 ### Moon medallion
 Obtained when beating Jaken the great
+
+![alt](https://i.postimg.cc/SRGSpTFq/Moon_Medallion.webp)
 
 ## Personal Letter to the Kingdom of Nibana
 Can be found at the Radaxian Castle after rescuing Egle. It's requiered to get the Hirotta Stone
 
+![alt](https://i.postimg.cc/yxT1zQ4K/Letter.webp)
+
 ## Hirotta Stone
 Stone the contains the key to finding the gold crown
 
+![alt](https://i.postimg.cc/qqGJdbVp/Hirotta_Stone.webp)
+
 ## Gold crown
 Item found at Craigg Lakeand when obtaining it, the game finishes. 
+
+![alt](https://i.postimg.cc/wMkqdf8p/Gold_Crown.webp)
