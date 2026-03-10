@@ -21,7 +21,7 @@ On this last part, we'll have to swim underwater while avoiding new aquatic enem
 
 ## Items found
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#power-bracelet)
-- Baum bags
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Level 2: Mt. Eternal (2)
 
@@ -37,7 +37,7 @@ At the end of the level, we'll lose our bike before facing Gooseka the Slippery 
 - [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
 ## Items found
-- Baum bags
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Sukopako Motorcycle
 - Power Bracelet
 - Teleport Powder
@@ -59,7 +59,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Vida extra
 
 # Nivel 4: Hombre de la isla Nurari
@@ -74,7 +74,7 @@ Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el P
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Peticopter
 
 # Nivel 5: Hombre de la isla Nurari (2)
@@ -89,7 +89,7 @@ Tras avanzar durante un tiempo por el nivel, finalmente llegaremos al Onigiri.
 - [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 6: La ciudad de Namui
 Al comenzar el nivel encontraremos una tienda justo enfrente. Es recomendable comprar el Peticopter, ya que nos permitirá avanzar más rápidamente por el escenario y recoger una mayor cantidad de Baums.
@@ -107,7 +107,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 - [Ox (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ox)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 7: Montaña Kave
 El nivel se desarrolla en el interior de una montaña con numerosos enemigos, bloques destructibles y tramos de lava. Durante el recorrido se pueden obtener objetos como el anillo de fuego y la Telepathy Ball, además de una vida extra al activar un bloque especial que abre un camino oculto.
@@ -125,7 +125,7 @@ AQUI HAY UN SECRETO
 - [Chokkina the Sly (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#chokkina-the-sly)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Power Bracelet
 - Telepathy Ball
 - Vida extra
@@ -141,7 +141,7 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 - [Grizzly Bear (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#grizzly-bear)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Sukopako Motorcycle
 - Cápsula Mágica A
 - Psychic Wand
@@ -154,7 +154,7 @@ El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante e
 - [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 10: Tierras bajas de Bingoo
 El nivel comienza frente a una tienda donde pueden adquirirse el Peticopter, la Cápsula Mágica B y Teleport Powder. Se recomienda comprar el Peticopter para avanzar más rápidamente por el escenario.
@@ -167,7 +167,7 @@ Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan r
 - [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 11: Castillo de Radaxian
 El nivel se desarrolla en el Castillo de Radaxian, donde Alex debe avanzar a través de caminos laberínticos con pinchos móviles, fantasmas y numerosos bloques destructibles. Es posible subir y bajar escaleras para explorar distintas áreas del castillo.
@@ -184,7 +184,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Carta personal al reino de Nibana
 - Telepathy ball
 
@@ -199,7 +199,7 @@ Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo o
 - [Gooseka the Slippery (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#gooseka-the-slippery)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Cápsula Mágica A
 - Cápsula Mágica B
 - Vida extra
@@ -211,7 +211,7 @@ El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izq
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
 # Nivel 14: Reino de Nibana
 Comenzaremos entrando al castillo, donde encontraremos al rey de Nibanna. Nos entregará una Stone Slab y un Onigiri. Este nivel es muy breve.
@@ -232,7 +232,7 @@ Al final del nivel encontraremos también un Power Bracelet. Durante el recorrid
 - [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Sukopako Motorcycle
 - Power Bracelet
 - Psychic Wand
@@ -248,7 +248,7 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 - [Jaken the Great (Final Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#jaken-the-great)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Power Bracelet
 - Vida extra
 - Teleport Powder
@@ -265,5 +265,5 @@ Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida
 - [Merman](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#merman)
 
 ## Objetos que podemos encontrar:
-- Baums
+- [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - Corona
