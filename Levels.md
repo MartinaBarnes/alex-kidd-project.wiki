@@ -86,7 +86,7 @@ Tras avanzar durante un tiempo por el nivel, finalmente llegaremos al Onigiri.
 
 ## Enemigos que podemos encontrar: 
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
-- Fly fish
+- [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
 ## Objetos que podemos encontrar:
 - Baums
@@ -151,7 +151,7 @@ El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante e
 
 ## Enemigos que podemos encontrar: 
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
-- Fly fish
+- [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
 
 ## Objetos que podemos encontrar:
 - Baums
