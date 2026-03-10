@@ -121,7 +121,7 @@ AQUI HAY UN SECRETO
 - Derobat
 - Sasori
 - Flame
--[Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
+- [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Chokkina the Clever (Boss)
 
 ## Objetos que podemos encontrar:
@@ -137,7 +137,7 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 
 ## Enemigos que podemos encontrar: 
 - Derobat
-- Ghost
+- [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Grizzly Bear
 
 ## Objetos que podemos encontrar:
@@ -177,7 +177,7 @@ Durante el recorrido, Alex debe rescatar a Egle resolviendo un puzzle de bloques
 Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser derrotado para completar el nivel.
 
 ## Enemigos que podemos encontrar: 
-- Ghost
+- [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Flame
 - Derobat
 - Kaerun
@@ -244,7 +244,7 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 - Flame
 - Sasori
 - Kaerun
-- Ghost
+- [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 
 ## Objetos que podemos encontrar:
 - Baums
