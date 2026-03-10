@@ -1,6 +1,6 @@
 Non playable characters that are featured in Alex Kidd: In miracle world.
 
-#Saint Nurari
+# Saint Nurari
 Foster parent and mentor of ALex Kidd, he showns the protagonist the shellcore technique and it's the one who tells Alez Kidd about Radaxian so he starts the adventure.
 
 ![alt](https://i.postimg.cc/T3BzkCqY/Saint-Nurari.webp)
