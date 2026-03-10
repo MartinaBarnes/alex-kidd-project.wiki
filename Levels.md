@@ -74,6 +74,8 @@ Continuing along the path, we must keep jumping between platforms to reach anoth
 
 At the end of the level, we will meet Saint Nurari, who will give us the Peticopter. After talking to him and collecting the Peticopter, we can pick up the Onigiri that marks the end of the level.
 
+<img width="869" height="652" alt="image" src="https://github.com/user-attachments/assets/b4ca106c-72fa-49b1-ae54-380884586dd5" />
+
 ## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -88,6 +90,8 @@ In this level, we will start by using the Peticopter. During the journey, we mus
 As we progress, we can land on the red balls and either shoot at enemies or simply avoid them. It is important to carefully control the height of the Peticopter to avoid the obstacles that appear along the way.
 
 After moving through the level for a while, we will finally reach the Onigiri.
+
+<img width="866" height="652" alt="image" src="https://github.com/user-attachments/assets/e6a98102-07f2-430a-828a-dc7b32095456" />
 
 ## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
@@ -105,6 +109,8 @@ Further along, we will see a fireball rotating around a yellow question mark box
 
 Thanks to the Peticopter, we can avoid most enemies and collect many of the Baums in the level. At the end of the stage, we must leave the Peticopter and face a bull, which we need to defeat by hitting it several times. After defeating it, we will talk to Saint Nurari, who will give us the Onigiri that marks the end of the level.
 
+<img width="866" height="649" alt="image" src="https://github.com/user-attachments/assets/0737ecfe-9c67-4447-b38f-0f0255ce33ed" />
+
 ## Enemies encountered
 - [Hopper](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#hopper)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -120,6 +126,8 @@ The level takes place inside a mountain with numerous enemies, destructible bloc
 There are also dangerous skull boxes and a block that releases a ghost, so it is necessary to proceed with caution. After passing the final lava section, the level ends with a rock-paper-scissors challenge against Chokkina the Sly, and winning grants the rice ball.
 
 AQUI HAY UN SECRETO
+
+<img width="871" height="654" alt="image" src="https://github.com/user-attachments/assets/c82f1d08-e6d6-47a6-85b6-5646bb7ff5f2" />
 
 ## Enemies encountered
 - [Rolling Rock](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#rolling-rock)
@@ -140,6 +148,8 @@ The level begins in the jungle, in front of a shop where several items can be pu
 
 At the end of the level, Grizzly Bear appears, whom Alex must defeat with punches. After defeating him, the enemy will drop the rice ball.
 
+<img width="866" height="650" alt="image" src="https://github.com/user-attachments/assets/c9af3639-b606-4789-bf84-09910b92045a" />
+
 ## Enemies encountered
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
@@ -154,6 +164,8 @@ At the end of the level, Grizzly Bear appears, whom Alex must defeat with punche
 # Level 9: The Dark Jungle, The Lake
 The level begins with Alex moving on a motorboat over the water. During the journey, he must move quickly while jumping between red balls, avoiding collisions with them. Alex can also throw fireballs to defend himself. Soon, we will reach the rice ball.
 
+<img width="865" height="648" alt="image" src="https://github.com/user-attachments/assets/675485d8-63d7-411a-a9eb-595827e6f337" />
+
 ## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - [Fly fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#fly-fish)
@@ -165,6 +177,8 @@ The level begins with Alex moving on a motorboat over the water. During the jour
 The level begins in front of a shop where the Peticopter, Magic Capsule B, and Teleport Powder can be purchased. It is recommended to buy the Peticopter to move faster through the stage.
 
 During the journey, there are several stretches of green sludge and clouds that shoot lightning, which must be avoided. At the end of the level, it is necessary to leave the Peticopter and face Parplin the Pursuer. After defeating him, Alex obtains the Onigiri.
+
+<img width="866" height="655" alt="image" src="https://github.com/user-attachments/assets/6ecc1a3f-b888-42cb-ab7b-175313ad8cc6" />
 
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -180,6 +194,8 @@ The level takes place in the Castle of Radaxian, where Alex must navigate throug
 During the journey, Alex must rescue Egle by solving a block puzzle using punches, the solution to which was only found in the game manual. Due to its size, the level allows for collecting a large number of items.
 
 At the end of the castle, Alex faces Gooseka the Slippery, who must be defeated to complete the level.
+
+<img width="867" height="652" alt="image" src="https://github.com/user-attachments/assets/77e648b1-174b-46a4-860d-62d2425e8dd1" />
 
 ## Enemies encountered
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
@@ -199,6 +215,8 @@ The level takes place in a city with several buildings and blocks. Soon, a shop 
 
 After progressing a short distance, Alex faces Gooseka the Slippery, and upon defeating him, obtains the Onigiri, which is necessary to continue the adventure.
 
+<img width="867" height="649" alt="image" src="https://github.com/user-attachments/assets/46a22a40-1c4e-4da4-9efc-0d20f1f670dc" />
+
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
@@ -212,6 +230,8 @@ After progressing a short distance, Alex faces Gooseka the Slippery, and upon de
 
 # Level 13: Radaxian City (2)
 The level begins with Alex using the Peticopter, moving from right to left. During the journey, we must avoid colliding with enemies and red balls. After overcoming this obstacle section, the level quickly reaches its end.
+
+<img width="865" height="650" alt="image" src="https://github.com/user-attachments/assets/fb7fbdd4-2b4c-4e98-b4d9-47ac0c0d19c5" />
 
 ## Enemies encountered
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
@@ -233,6 +253,8 @@ We will start a few steps from a shop where the Sukopako Motorcycle, Power Brace
 
 At the end of the level, we will also find a Power Bracelet. During the journey, we will fight Parplin the Pursuer; upon defeating him, we will obtain the rice ball.
 
+<img width="865" height="648" alt="image" src="https://github.com/user-attachments/assets/feeddfea-3637-4d59-86f4-907def67f10f" />
+
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Parplin the Pursuer (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#parplin-the-pursuer)
@@ -247,6 +269,8 @@ At the end of the level, we will also find a Power Bracelet. During the journey,
 We will start at the entrance of Janken Castle. This level is also very labyrinthine, and we can encounter and find various items; in some areas, we will need to crouch to obtain objects such as the Power Bracelet. We will also find blocks that disappear when stepped on, along with many different types of puzzles and parkour challenges. It is very easy to be careless and leave many items behind.
 
 At the end, we must defeat Janken in a room. Upon defeating him, he will turn to stone. We can then enter a room above that chamber, where we will find Alex’s fiancée, Princess Lora, who will give us the rice ball.
+
+<img width="866" height="650" alt="image" src="https://github.com/user-attachments/assets/3904be22-7617-4ff7-afa4-a620b048ca8b" />
 
 ## Enemies encountered
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
@@ -267,6 +291,8 @@ We will start the level at the edge of the water, from where we must jump to pro
 After advancing, we will fall into a room with a golden door. There, we will use the stones we have collected throughout the game to open the way. By doing so, we will access a new room where a puzzle awaits us.
 
 This puzzle must be solved by following the instructions from the previously obtained Stone Slab. If we step on the indicated tiles correctly, we will obtain the crown. This will mark the final of the game.
+
+<img width="865" height="652" alt="image" src="https://github.com/user-attachments/assets/d0879189-6684-4fb9-bd10-6777611ccffa" />
 
 ## Enemies encountered
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
