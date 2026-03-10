@@ -104,7 +104,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 - [Hopper](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#hopper)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
-- Ox (Boss)
+- [Ox (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ox)
 
 ## Objetos que podemos encontrar:
 - Baums
