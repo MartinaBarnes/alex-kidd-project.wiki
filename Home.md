@@ -7,17 +7,45 @@ This game was originally going to be a game adaptation for the famous anime seri
 # Team Members
 
 Martina Barnes
-* role here
+* Coder
 * [MartinaBarnes](https://github.com/MartinaBarnes)
 
 Àlex Barreiro
-* role here
+* Artist
 * [aalexbh](https://github.com/aalexbh)
 
 Alberto Blanco
-* role here
+* Coder
 * [alberto-blanco-celdran](https://github.com/alberto-blanco-celdran)
 
 Sandra Salvador
-* role here
+* Designer
 * [SandraSM07](https://github.com/SandraSM07)
+
+# Index
+
+## Basic info
+* [Home](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Home)
+* [Premise](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Premise)
+
+## Design
+* [Protagonist](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Protagonist)
+* [Enemies](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies)
+* [NPCs](https://github.com/MartinaBarnes/alex-kidd-project/wiki/NPCs)
+* [Levels](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Levels)
+* [Boxes](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Boxes)
+* [Checkpoints](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Checkpoints)
+* [Items](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items)
+* [Item Shop](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
+* [Vehicles](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Vehicles)
+
+## UI
+* [Level transition screen](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Level-transition-screen)
+* [Start sequence](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Start-sequence)
+* [Status screen](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Status-screen)
+
+## Audio
+* [Audio](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Audio)
+
+## Art
+* [Assets](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Assets)
