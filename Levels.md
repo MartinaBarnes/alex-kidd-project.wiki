@@ -261,7 +261,7 @@ Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida
 
 ## Enemigos que podemos encontrar: 
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
-- Fishman
+- [Merman](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#merman)
 
 ## Objetos que podemos encontrar:
 - Baums
