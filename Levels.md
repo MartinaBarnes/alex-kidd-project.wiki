@@ -32,6 +32,8 @@ The level contains sets of breakable block mountains (with sludge pools beneath 
 
 At the end of the level, we'll lose our bike before facing Gooseka the Slippery on a rock, paper, scissors match. Upon winning, he'll die and leave a rice ball behind, marking the end of the level.
 
+<img width="873" height="655" alt="image" src="https://github.com/user-attachments/assets/4017e950-ac2a-44c2-805e-33d7e24dae46" />
+
 ## Enemies encountered
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster Frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
@@ -43,7 +45,7 @@ At the end of the level, we'll lose our bike before facing Gooseka the Slippery 
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 3: Lago profundo
+# Level 3: Deep Lake
 The level begins in a water area. On the left, we will find a yellow question mark box with a purple outline containing an extra life, represented by a small Alex Kidd.
 
 As we move through the water, an octopus-shaped enemy will appear. To defeat it, we must gradually destroy the red balls surrounding it. Once defeated, we can enter the hole where it was and continue along the path.
@@ -51,6 +53,8 @@ As we move through the water, an octopus-shaped enemy will appear. To defeat it,
 Next, we need to move to the right, avoiding or defeating any enemies that appear along the way. At the end of the water area, we will reach a stretch of solid ground where numerous Baums can be found.
 
 In the final part of the level, we will face several enemies before reaching the end. There, we will find the Onigiri and another extra life. However, the red balls cannot be destroyed, so we must avoid them.
+
+<img width="866" height="649" alt="image" src="https://github.com/user-attachments/assets/f173f578-2551-47f8-ad4e-be0cb66e4f3e" />
 
 ## Enemies encountered
 - [Octopus](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#octopus)
@@ -63,7 +67,7 @@ In the final part of the level, we will face several enemies before reaching the
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 4: Hombre de la isla Nurari
+# Level 4: Man of Nurari Island
 In this level, we will start by jumping across several blue and red bubbles that act as platforms. After passing this section, we will reach a short area with lava; if we fall into it, we will die instantly.
 
 Continuing along the path, we must keep jumping between platforms to reach another stretch of lava. After passing it, various enemies will appear that we need to either avoid or defeat in order to proceed.
@@ -78,7 +82,7 @@ At the end of the level, we will meet Saint Nurari, who will give us the Peticop
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 - [Peticopter](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 5: Hombre de la isla Nurari (2)
+# Level 5: Man of Nurari Island (2)
 In this level, we will start by using the Peticopter. During the journey, we must avoid falling into the water or colliding with enemies and red balls, as doing so will cause us to lose the vehicle and die.
 
 As we progress, we can land on the red balls and either shoot at enemies or simply avoid them. It is important to carefully control the height of the Peticopter to avoid the obstacles that appear along the way.
@@ -92,7 +96,7 @@ After moving through the level for a while, we will finally reach the Onigiri.
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
-# Nivel 6: La ciudad de Namui
+# Level 6: Namui City
 At the beginning of the level, we will find a shop right in front of us. It is recommended to buy the Peticopter, as it will allow us to move faster through the stage and collect more Baums.
 
 The stage is set in a city or small town, with several buildings along the way. We will also encounter boxes with a skull symbol, which are best avoided.
@@ -110,7 +114,7 @@ Thanks to the Peticopter, we can avoid most enemies and collect many of the Baum
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
-# Nivel 7: Montaña Kave
+# Level 7: Kave Mountain
 The level takes place inside a mountain with numerous enemies, destructible blocks, and stretches of lava. Along the way, items such as the Fire Ring and the Telepathy Ball can be obtained, as well as an extra life by activating a special block that opens a hidden path.
 
 There are also dangerous skull boxes and a block that releases a ghost, so it is necessary to proceed with caution. After passing the final lava section, the level ends with a rock-paper-scissors challenge against Chokkina the Sly, and winning grants the rice ball.
@@ -131,7 +135,7 @@ AQUI HAY UN SECRETO
 - [Telepathy Ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
 - [Vida extra](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 8: La Selva Negra
+# Level 8: The Dark Jungle
 The level begins in the jungle, in front of a shop where several items can be purchased, including the Sukopako Motorcycle, Magic Capsule A, and the Psychic Wand. It is recommended to get the motorcycle to move faster and overcome the numerous sections with jumps and spikes.
 
 At the end of the level, Grizzly Bear appears, whom Alex must defeat with punches. After defeating him, the enemy will drop the rice ball.
@@ -147,7 +151,7 @@ At the end of the level, Grizzly Bear appears, whom Alex must defeat with punche
 - [Cápsula Mágica A](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 9: La Selva Negra, el lago
+# Level 9: The Dark Jungle, The Lake
 The level begins with Alex moving on a motorboat over the water. During the journey, he must move quickly while jumping between red balls, avoiding collisions with them. Alex can also throw fireballs to defend himself. Soon, we will reach the rice ball.
 
 ## Enemies encountered
@@ -157,7 +161,7 @@ The level begins with Alex moving on a motorboat over the water. During the jour
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
-# Nivel 10: Tierras bajas de Bingoo
+# Level 10: Bingoo Lowlands
 The level begins in front of a shop where the Peticopter, Magic Capsule B, and Teleport Powder can be purchased. It is recommended to buy the Peticopter to move faster through the stage.
 
 During the journey, there are several stretches of green sludge and clouds that shoot lightning, which must be avoided. At the end of the level, it is necessary to leave the Peticopter and face Parplin the Pursuer. After defeating him, Alex obtains the Onigiri.
@@ -170,7 +174,7 @@ During the journey, there are several stretches of green sludge and clouds that 
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
-# Nivel 11: Castillo de Radaxian
+# Level 11: Radaxian Castle
 The level takes place in the Castle of Radaxian, where Alex must navigate through maze-like paths filled with moving spikes, ghosts, and numerous destructible blocks. It is possible to go up and down stairs to explore different areas of the castle.
 
 During the journey, Alex must rescue Egle by solving a block puzzle using punches, the solution to which was only found in the game manual. Due to its size, the level allows for collecting a large number of items.
@@ -190,7 +194,7 @@ At the end of the castle, Alex faces Gooseka the Slippery, who must be defeated 
 - [Personal Letter to the Kingdom of Nibana](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#personal-letter-to-the-kingdom-of-nibana)
 - [Telepathy ball](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#telepathy-ball)
 
-# Nivel 12: Ciudad de Radactian
+# Level 12: Radaxian City
 The level takes place in a city with several buildings and blocks. Soon, a shop appears where Magic Capsule A, Magic Capsule B, and an extra life can be purchased.
 
 After progressing a short distance, Alex faces Gooseka the Slippery, and upon defeating him, obtains the Onigiri, which is necessary to continue the adventure.
@@ -206,7 +210,7 @@ After progressing a short distance, Alex faces Gooseka the Slippery, and upon de
 - [Cápsula Mágica B](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 13: Ciudad de Radactian (2)
+# Level 13: Radaxian City (2)
 The level begins with Alex using the Peticopter, moving from right to left. During the journey, we must avoid colliding with enemies and red balls. After overcoming this obstacle section, the level quickly reaches its end.
 
 ## Enemies encountered
@@ -215,7 +219,7 @@ The level begins with Alex using the Peticopter, moving from right to left. Duri
 ## Items found
 - [Baum bags](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#bag-of-baum)
 
-# Nivel 14: Reino de Nibana
+# Level 14: Kingdom of Nibana
 We will start by entering the castle, where we will find the King of Nibanna. He will give us a Stone Slab and an Onigiri. This level is very short.
 
 ## Enemies encountered
@@ -224,7 +228,7 @@ We will start by entering the castle, where we will find the King of Nibanna. He
 ## Items found
 - [Hirotta Stone](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#hirotta-stone)
 
-# Nivel 15: Reino de Nibana (2)
+# Level 15: Kingdom of Nibana (2)
 We will start a few steps from a shop where the Sukopako Motorcycle, Power Bracelet, and Psychic Wand can be found. It is recommended to buy everything, as we are near the end of the game; however, prioritize the Sukopako Motorcycle, since it is useful to have equipped in this level to move faster.
 
 At the end of the level, we will also find a Power Bracelet. During the journey, we will fight Parplin the Pursuer; upon defeating him, we will obtain the rice ball.
@@ -239,7 +243,7 @@ At the end of the level, we will also find a Power Bracelet. During the journey,
 - [Power Bracelet](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Psychic Wand](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 
-# Nivel 16: El castillo de Janken
+# Level 16: Janken Castle
 We will start at the entrance of Janken Castle. This level is also very labyrinthine, and we can encounter and find various items; in some areas, we will need to crouch to obtain objects such as the Power Bracelet. We will also find blocks that disappear when stepped on, along with many different types of puzzles and parkour challenges. It is very easy to be careless and leave many items behind.
 
 At the end, we must defeat Janken in a room. Upon defeating him, he will turn to stone. We can then enter a room above that chamber, where we will find Alex’s fiancée, Princess Lora, who will give us the rice ball.
@@ -257,7 +261,7 @@ At the end, we must defeat Janken in a room. Upon defeating him, he will turn to
 - [Extra life](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Item-shop)
 - [Teleport Powder](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Items#teleport-powder)
 
-# Nivel 17: Lago Cragg
+# Level 17: Cragg Lake
 We will start the level at the edge of the water, from where we must jump to progress. Next, we will need to defeat the Fishman and continue along the path he was blocking.
 
 After advancing, we will fall into a room with a golden door. There, we will use the stones we have collected throughout the game to open the way. By doing so, we will access a new room where a puzzle awaits us.
