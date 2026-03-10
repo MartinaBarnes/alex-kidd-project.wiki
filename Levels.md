@@ -111,7 +111,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 # Nivel 7: Montaña Kave
 El nivel se desarrolla en el interior de una montaña con numerosos enemigos, bloques destructibles y tramos de lava. Durante el recorrido se pueden obtener objetos como el anillo de fuego y la Telepathy Ball, además de una vida extra al activar un bloque especial que abre un camino oculto.
 
-También aparecen cajas peligrosas con calaveras y un bloque que libera un fantasma, por lo que es necesario avanzar con precaución. Tras superar el último tramo de lava, el nivel finaliza con un desafío de piedra, papel o tijera contra Chokkina the Clever, y al ganar se obtiene el onigiri.
+También aparecen cajas peligrosas con calaveras y un bloque que libera un fantasma, por lo que es necesario avanzar con precaución. Tras superar el último tramo de lava, el nivel finaliza con un desafío de piedra, papel o tijera contra Chokkina the Sly, y al ganar se obtiene el onigiri.
 
 AQUI HAY UN SECRETO
 
