@@ -2,8 +2,7 @@ There is a total of 17 levels with varying lengths and levels of difficulty. The
 
 ![Rice ball image](https://i.postimg.cc/13PsWqYL/onigiri.png)
 
-# Level 1: Mt. Eternal
-<img width="877" height="658" alt="image" src="https://github.com/user-attachments/assets/c105d1fe-08f9-4c6d-b7de-d474e561f5be" />
+# Level 1: Mt. Eternal <img width="877" height="658" alt="image" src="https://github.com/user-attachments/assets/c105d1fe-08f9-4c6d-b7de-d474e561f5be" />
 Mt. Eternal is the first level of the game and introduces the basic mechanics of movement, punching blocks, and swimming. The level begins at the top of the mountain. At the starting point we can find a [yellow question mark box](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Boxes#yellow-with-question-mark) containing a _Power Bracelet_.
 
 Next, while descending the mountain, we'll find another yellow question mark box containing a [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost), and later, a [purple skull box](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Boxes#purple-with-skull) which will spawn [Ghosts](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost).
