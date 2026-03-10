@@ -54,7 +54,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 ## Enemigos que podemos encontrar: 
 - Tentacles
 - [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
-- Killer fish
+- [Killer fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#killer-fish)
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Sasori
 
