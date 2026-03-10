@@ -101,7 +101,7 @@ Más adelante veremos una bola de fuego girando alrededor de una caja amarilla c
 Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger muchos de los Baums que aparecen en el nivel. Al final del recorrido tendremos que abandonar el Peticopter y enfrentarnos a un toro, al que deberemos derrotar golpeándolo varias veces. Tras vencerlo, hablaremos con Saint Nurari, quien nos entregará el Onigiri que marca el final del nivel.
 
 ## Enemigos que podemos encontrar: 
-- Daruman
+- [Hopper](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#hopper)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - Ox (Boss)
