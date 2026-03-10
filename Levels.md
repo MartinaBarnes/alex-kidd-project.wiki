@@ -153,6 +153,7 @@ At the end of the level, Grizzly Bear appears, whom Alex must defeat with punche
 ## Enemies encountered
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
+-[Monkey](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monkey)
 - [Grizzly Bear (Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#grizzly-bear)
 
 ## Items found
