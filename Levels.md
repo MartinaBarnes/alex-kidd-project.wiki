@@ -180,7 +180,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Flame
 - Derobat
-- Kaerun
+- [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - Sasori
 
 ## Objetos que podemos encontrar:
@@ -243,7 +243,7 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 ## Enemigos que podemos encontrar: 
 - Flame
 - Sasori
-- Kaerun
+- [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 
 ## Objetos que podemos encontrar:
