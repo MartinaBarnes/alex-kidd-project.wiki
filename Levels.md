@@ -53,7 +53,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 
 ## Enemigos que podemos encontrar: 
 - Tentacles
-- Petit fish
+- [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - Killer fish
 - [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Sasori
@@ -260,7 +260,7 @@ Tras avanzar caeremos en una sala con una puerta dorada. Allí utilizaremos las 
 Este puzle debe resolverse siguiendo las instrucciones de la Stone Slab obtenida anteriormente. Si pisamos correctamente las casillas indicadas, conseguiremos la corona. Con ello finalizaremos el videojuego.
 
 ## Enemigos que podemos encontrar: 
-- Petit fish
+- [Poisonous fish](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#poisonous-fish)
 - Fishman
 
 ## Objetos que podemos encontrar:
