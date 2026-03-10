@@ -103,7 +103,7 @@ Gracias al Peticopter podremos esquivar a la mayoría de los enemigos y recoger 
 ## Enemigos que podemos encontrar: 
 - Daruman
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - Ox (Boss)
 
 ## Objetos que podemos encontrar:
@@ -120,7 +120,7 @@ AQUI HAY UN SECRETO
 - [Rolling Rock](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#rolling-rock)
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
 - Chokkina the Clever (Boss)
 
@@ -163,7 +163,7 @@ Durante el recorrido aparecen varios tramos de lodo verdoso y nubes que lanzan r
 
 ## Enemigos que podemos encontrar: 
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - Parplin the Pursuer (Boss)
 
 ## Objetos que podemos encontrar:
@@ -178,7 +178,7 @@ Al final del castillo, Alex se enfrenta a Gooseka the Slippery, quien debe ser d
 
 ## Enemigos que podemos encontrar: 
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Bat](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#bat)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
@@ -195,7 +195,7 @@ Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo o
 
 ## Enemigos que podemos encontrar: 
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - Gooseka the Slippery
 
 ## Objetos que podemos encontrar:
@@ -241,7 +241,7 @@ Al final del nivel encontraremos también un Power Bracelet. Durante el recorrid
 Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico tambien y podremos enfrentar y encontrar diferentes objetos, incluso en algunas zonas tendremos que ir agachados para poder obtener objetos como el Power Bracelet. También encontraremos bloques que al pisarlos desaparecen, y muchos tipos de puzzles y parkours diferentes. Es muy facil no tener cuidado y dejar muchos objetos atrás. Al final tendremos que derrotar a Janken en una sala. Al derrotarlo se petrificará. Podremos entrar a una habitacion sobre esa sala donde encontraremos a la prometida de Alex, la princesa Lora que nos entregará el onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Flame
+- [Flame](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#flame)
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
