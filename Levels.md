@@ -245,6 +245,7 @@ Comenzaremos en la entrada del castillo de Janken. Este nivel es muy laberintico
 - [Scorpion](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#scorpion)
 - [Monster frog](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-frog)
 - [Ghost](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#ghost)
+- [Jaken the Great (Final Boss)](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#jaken-the-great)
 
 ## Objetos que podemos encontrar:
 - Baums
