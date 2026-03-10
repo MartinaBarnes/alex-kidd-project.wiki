@@ -55,7 +55,7 @@ En esta última parte del nivel tendremos que enfrentarnos a varios enemigos ant
 - Tentacles
 - Petit fish
 - Killer fish
-- Kaicho
+- [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Sasori
 
 ## Objetos que podemos encontrar:
@@ -70,7 +70,7 @@ Continuando el recorrido, tendremos que seguir saltando entre plataformas hasta 
 Al final del nivel nos encontraremos con Saint Nurari, quien nos entregará el Peticopter. Tras hablar con él y recoger el Peticopter, podremos recoger el Onigiri que marca el final del nivel.
 
 ## Enemigos que podemos encontrar: 
-- Kaicho
+- [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Sasori
 
 ## Objetos que podemos encontrar:
@@ -85,7 +85,7 @@ Mientras avanzamos podremos colocarnos sobre  las bolas rojas y disparar a los e
 Tras avanzar durante un tiempo por el nivel, finalmente llegaremos al Onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Kaicho
+- [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Fly fish
 
 ## Objetos que podemos encontrar:
@@ -150,7 +150,7 @@ Al final del nivel aparece Grizzly Bear, a quien Alex debe derrotar a puñetazos
 El nivel comienza con Alex desplazándose en una lancha sobre el agua. Durante el recorrido debe avanzar rápidamente mientras salta entre bolas rojas, evitando chocar con ellas. Alex también puede lanzar bolas de fuego para defenderse. Pronto encontraremos el onigiri.
 
 ## Enemigos que podemos encontrar: 
-- Kaicho
+- [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 - Fly fish
 
 ## Objetos que podemos encontrar:
@@ -208,7 +208,7 @@ Tras avanzar un poco, Alex se enfrenta a Gooseka the Slippery, y al derrotarlo o
 El nivel comienza con Alex usando el Peticopter, desplazándose de derecha a izquierda. Durante el recorrido debemos evitar chocar con enemigos y bolas rojas. Tras superar esta sección de obstáculos, el nivel llega rápidamente a su final.
 
 ## Enemigos que podemos encontrar: 
-- Kaicho
+- [Monster bird](https://github.com/MartinaBarnes/alex-kidd-project/wiki/Enemies#monster-bird)
 
 ## Objetos que podemos encontrar:
 - Baums
