@@ -125,8 +125,6 @@ The level takes place inside a mountain with numerous enemies, destructible bloc
 
 There are also dangerous skull boxes and a block that releases a ghost, so it is necessary to proceed with caution. After passing the final lava section, the level ends with a rock-paper-scissors challenge against Chokkina the Sly, and winning grants the rice ball.
 
-AQUI HAY UN SECRETO
-
 <img width="871" height="654" alt="image" src="https://github.com/user-attachments/assets/c82f1d08-e6d6-47a6-85b6-5646bb7ff5f2" />
 
 ## Enemies encountered
